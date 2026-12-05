@@ -3,7 +3,7 @@
 set -eu
 test "$(id -u)" = 0
 test "$(hostname)" = iZ7xvdg03zfe81sjmwvor8Z
-release=/var/www/kotoba/releases/v1.2.0-accounts-20261206
+release=/var/www/kotoba/releases/v1.2.0-accounts-20261206-02
 test ! -e "$release"
 sha256sum -c release.tar.gz.sha256
 mkdir "$release"
@@ -99,7 +99,13 @@ for attempt in 1 2 3 4 5 6 7 8 9 10; do
 done
 test "$ready" = 1
 systemctl reload nginx
-curl -fsS --resolve 8.148.214.232:443:127.0.0.1 https://8.148.214.232/api/session | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["accountsEnabled"] and not d["accountPreview"] and d["user"] is None'
+ready=0
+# Reload signals the Nginx master asynchronously; old workers can briefly reply.
+for attempt in 1 2 3 4 5 6 7 8 9 10; do
+    if curl -fsS --resolve 8.148.214.232:443:127.0.0.1 https://8.148.214.232/api/session -o live-session.json && python3 -c 'import json; d=json.load(open("live-session.json")); assert d["accountsEnabled"] and not d["accountPreview"] and d["user"] is None'; then ready=1; break; fi
+    sleep 1
+done
+test "$ready" = 1
 curl -fsS --resolve 8.148.214.232:443:127.0.0.1 https://8.148.214.232/data/build-info.json > live-build.json
 cmp live-build.json "$release/site/data/build-info.json"
 systemctl enable --now kotoba-account-backup.timer
