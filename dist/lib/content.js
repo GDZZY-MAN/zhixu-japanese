@@ -102,7 +102,7 @@ export async function loadPackManifest({ refresh = false } = {}) {
   let candidate = await load(refresh ? 'reload' : 'default');
   if (!usableManifest(candidate)) {
     candidate = await load('reload');
-    if (!usableManifest(candidate)) throw new Error('JLPT 离线清单不完整，请连接本地服务后重试。');
+    if (!usableManifest(candidate)) throw new Error('离线包信息不完整，请联网刷新后重试。');
   }
   manifest = candidate;
   return manifest;

@@ -244,7 +244,7 @@ function beginPractice(mode, weakOnly = false) {
     mode = 'spelling';
     questions = buildPractice(pool, mode, { targetIds });
   }
-  if (!questions.length) return toast(weakOnly ? '这个方向暂时没有需要重练的薄弱词。' : '暂时没有足够的不同词条来组成这一轮练习。');
+  if (!questions.length) return toast(weakOnly ? '当前分类没有易错词。' : '当前词库中可用于此类练习的单词不足，请切换等级。');
   practice = { mode, weakOnly, questions, index: 0, answers: [] };
   openModal({ type: 'practice' });
 }
@@ -323,7 +323,7 @@ async function exportBackup() {
   anchor.remove();
   setTimeout(() => URL.revokeObjectURL(url), 60000);
   render();
-  toast('备份文件已生成，请保存到“文件”或其他安全位置。');
+  toast('备份已生成，请在下载列表或“文件”中确认保存。');
 }
 
 async function importBackup(file) {
@@ -345,7 +345,7 @@ async function confirmRestore() {
     closeModal();
     render();
     await refreshStatus();
-    toast('学习记录已恢复，可以接着学了。');
+    toast('学习记录已恢复。');
   } finally { actionLock = false; }
 }
 
@@ -366,7 +366,7 @@ async function runDownload(candidate = packManifest) {
     download.error = '';
     await refreshStatus();
     refreshDownloadPanels();
-    toast('离线准备完成。可以从桌面打开知序日语，断网也能继续学习。');
+    toast('离线包下载完成，当前等级可断网学习。');
   } catch (error) {
     download.running = false;
     download.error = readableError(error);
@@ -392,7 +392,7 @@ async function checkUpdates() {
     }
   }
   await refreshStatus();
-  toast('已经是当前最新版本，学习记录已保留。');
+  toast('已完成更新检查。');
 }
 
 function applyContent(content) {
@@ -597,7 +597,7 @@ async function boot() {
     await refreshStatus();
     activateWaitingUpdate();
   } catch (error) {
-    app.innerHTML = `<div class="fatal"><div class="brand-mark">知</div><h1 style="margin-top:20px">学习空间还没准备好</h1><p>${e(readableError(error))}</p><button class="button" id="retry-boot">重新加载</button></div>`;
+    app.innerHTML = `<div class="fatal"><div class="brand-mark">知</div><h1 style="margin-top:20px">页面加载失败</h1><p>${e(readableError(error))}</p><button class="button" id="retry-boot">重新加载</button></div>`;
     document.getElementById('retry-boot').onclick = () => location.reload();
   }
 }

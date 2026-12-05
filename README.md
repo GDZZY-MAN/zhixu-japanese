@@ -55,7 +55,7 @@
 
 浏览器测试会自动启动随机端口的独立本地服务，默认运行 Chromium 与 WebKit。先执行 `npm.cmd ci`，再将 `PLAYWRIGHT_BROWSERS_PATH` 设为 `.cache/playwright` 并运行 `npx playwright install chromium webkit`，最后执行 `npm.cmd run test:browser`。截图和结果写入 `test-results/`，浏览器测试不会读取日常浏览器记录。桌面浏览器模拟不能替代真机验收。
 
-Windows x64 离线包：在 Windows x64 下执行 `npm.cmd run build:portable`，输出到项目旁的“知序日语-Windows离线使用包-v1.1.2”；执行 `npm.cmd run test:portable` 可验证启动、无外部请求和按需音频加载。双击包内“启动知序日语.cmd”，地址保持 http://localhost:4175 ，原地址的记录需先导出再导入。
+Windows x64 离线包：在 Windows x64 下执行 `npm.cmd run build:portable`，输出到项目旁的“知序日语-Windows离线使用包-v1.1.3”；执行 `npm.cmd run test:portable` 可验证启动、无外部请求和按需音频加载。双击包内“启动知序日语.cmd”，地址保持 http://localhost:4175 ，原地址的记录需先导出再导入。
 
 完整的 HTTPS 部署、安全头、Docker、更新回滚、持续集成与真机验收步骤见 [部署与发布手册](docs/DEPLOYMENT.md)。
 

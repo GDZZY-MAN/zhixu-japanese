@@ -4,7 +4,7 @@
     const panel = document.createElement('div');
     panel.className = 'fatal';
     const title = document.createElement('h1');
-    title.textContent = '学习空间还没打开';
+    title.textContent = '页面加载失败';
     const text = document.createElement('p');
     text.textContent = message;
     const retry = document.createElement('button');
@@ -25,9 +25,9 @@
     showFailure('直接双击 HTML 文件时，浏览器会限制模块脚本和词库读取。请先在项目目录运行 npm.cmd run dev，再打开 http://localhost:4173。');
     return;
   }
-  const timer = setTimeout(() => showFailure('启动超过 20 秒。可能是词库请求未完成，或浏览器本地存储被阻止。请重新加载；首次打开需要联网。'), 20000);
+  const timer = setTimeout(() => showFailure('加载时间较长，请检查网络后重试。首次使用需要联网，并允许浏览器保存网站数据。'), 20000);
   import('./app.js').catch(error => {
     clearTimeout(timer);
-    showFailure(`启动脚本加载失败：${error.message}。请通过本地服务或正式 HTTPS 网址打开。`);
+    showFailure(`页面加载失败，请检查网络后重新加载。`);
   });
 })();

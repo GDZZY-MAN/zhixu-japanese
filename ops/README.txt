@@ -1,7 +1,7 @@
 知序日语 · 线上部署配置
 
 当前地址：https://8.148.214.232/
-版本：v1.1.2
+版本：v1.1.3
 后端：Nginx 静态文件，无账号服务、无生产 npm 依赖。
 当前发布：/var/www/kotoba/current/site
 归档目录：/var/www/kotoba/releases/

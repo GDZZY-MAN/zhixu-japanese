@@ -1,6 +1,6 @@
 import { rangedResponse } from './lib/range.js';
 
-const SHELL_VERSION = 'shell-daeb42d664db1b63';
+const SHELL_VERSION = 'shell-c2855024a72920ec';
 const SHELL_FILES = ['./', './index.html', './boot.js', './styles.css', './app.js', './manifest.webmanifest', './icons/favicon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './lib/scheduler.js', './lib/storage.js', './lib/backup.js', './lib/practice.js', './lib/content.js', './lib/range.js', './lib/ui.js', './lib/dialogs.js', './data/packs.json', './data/attribution.json'];
 const ROOT = new URL('./', self.location.href);
 const SHELL_PREFIX = `kotoba-shell:${ROOT.pathname}:`;
