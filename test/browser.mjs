@@ -233,7 +233,7 @@ for(const engine of engines) {
     await until(()=>page.locator('.download-bar').getAttribute('aria-valuenow').then(value=>Number(value)>=2),60000);
     await page.locator('[data-action="cancel-download"]').click();
     await page.locator('[data-action="download"]').waitFor({timeout:30000});
-    assert.ok(!(await page.locator('.status-pill').innerText()).includes('已就绪'));
+    assert.ok(!(await page.locator('.status-pill').getAttribute('aria-label')).includes('已就绪'));
     const partial=await page.evaluate(async(version)=>{
       const cache=await caches.open(`kotoba-content-${version}`);
       const keys=await cache.keys();
@@ -245,7 +245,7 @@ for(const engine of engines) {
     const repaired=page.waitForResponse(response=>response.url()===partial.corrupt && response.request().headers()['x-kotoba-download']==='1',{timeout:120000});
     await page.locator('[data-action="download"]').click();
     await repaired;
-    await until(async()=>(await page.locator('.status-pill').innerText()).includes('离线已就绪'),180000);
+    await until(async()=>(await page.locator('.status-pill').getAttribute('aria-label')).includes('离线已就绪'),180000);
     checks.push('interrupted download resumes; deliberately corrupted cached MP3 is detected and repaired');
 
     // A staged update that fails cannot replace the ready package or active manifest.
@@ -270,7 +270,7 @@ for(const engine of engines) {
     page=await context.newPage();
     await page.goto(baseURL,{waitUntil:'load'});
     await page.waitForSelector('.hero');
-    await until(async()=>(await page.locator('.status-pill').innerText()).includes('离线已就绪'));
+    await until(async()=>(await page.locator('.status-pill').getAttribute('aria-label')).includes('离线已就绪'));
     assert.equal(Object.keys((await saved(page)).progress).length,1);
     const attribution=await context.newPage();
     const attributionURL=new URL('data/attribution.json',page.url()).href;
