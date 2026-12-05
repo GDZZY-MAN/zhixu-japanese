@@ -33,7 +33,7 @@
 
     npm.cmd start
 
-默认仅在本机监听，打开 http://localhost:4173 。请通过本地服务打开，不能双击 HTML 运行。可用 `KOTOBA_HOST` 与 `KOTOBA_PORT` 显式配置监听地址和端口。普通局域网 HTTP 无法提供完整 PWA 离线安装；手机初次安装需要 HTTPS 来源。线上地址：https://8.148.214.232/ 。GitHub 仓库：https://github.com/GDZZY-MAN/zhixu-japanese （私有仓库，仅授权账号可见）。
+默认仅在本机监听，打开 http://localhost:4173 。请通过本地服务打开，不能双击 HTML 运行。可用 `KOTOBA_HOST` 与 `KOTOBA_PORT` 显式配置监听地址和端口。普通局域网 HTTP 无法提供完整 PWA 离线安装；手机初次安装需要 HTTPS 来源。线上地址：https://8.148.214.232/ 。GitHub 仓库：https://github.com/GDZZY-MAN/zhixu-japanese （公开仓库）。
 
 ## 离线使用
 
