@@ -1,0 +1,13 @@
+[Unit]
+Description=Back up Zhixu Japanese account database
+After=kotoba-accounts.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/kotoba/account-backup.py
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyPaths=/var/lib/kotoba
+ReadWritePaths=/var/backups/kotoba

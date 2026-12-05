@@ -18,12 +18,14 @@ def main() -> None:
     args = parser.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     entries = manifest["entries"]
+    # Entries use site-relative audio/ paths, including for staged packs.
+    audio_root = args.manifest.resolve().parent
     assert entries, "No audio entries."
     assert len({entry["id"] for entry in entries}) == len(entries), "Duplicate IDs."
     if manifest["complete"]:
         assert len(entries) == manifest["expectedWords"], "Complete manifest has missing recordings."
     for entry in entries:
-        path = root / "dist" / entry["path"]
+        path = audio_root / Path(entry["path"]).name
         content = path.read_bytes()
         assert len(content) == entry["bytes"], f"Incorrect size: {path}"
         assert hashlib.sha256(content).hexdigest() == entry["sha256"], f"Incorrect hash: {path}"
@@ -35,7 +37,7 @@ def main() -> None:
     for entry in selected:
         command = [
             imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-loglevel", "error",
-            "-i", str(root / "dist" / entry["path"]), "-f", "null", "-",
+            "-i", str(audio_root / Path(entry["path"]).name), "-f", "null", "-",
         ]
         result = subprocess.run(command, capture_output=True)
         assert result.returncode == 0, f"Cannot decode {entry['id']}: {result.stderr!r}"

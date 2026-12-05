@@ -30,6 +30,10 @@ if ($LASTEXITCODE -ne 0) {
     & $audioPythonExecutable $audioPipBootstrap --no-cache-dir --no-warn-script-location
     if ($LASTEXITCODE -ne 0) { throw 'Project-local pip setup failed.' }
 }
-& $audioPythonExecutable -m pip install --no-cache-dir --no-warn-script-location --only-binary=:all: -r (Join-Path $audioToolRoot 'requirements.txt')
+& $audioPythonExecutable -m pip install --no-warn-script-location setuptools wheel
+if ($LASTEXITCODE -ne 0) { throw 'Project-local Python build tools setup failed.' }
+& $audioPythonExecutable -m pip install --no-build-isolation --no-warn-script-location -r (Join-Path $audioToolRoot 'requirements.txt')
 if ($LASTEXITCODE -ne 0) { throw 'Project-local audio dependency setup failed.' }
+& $audioPythonExecutable (Join-Path $audioToolRoot 'setup_models.py')
+if ($LASTEXITCODE -ne 0) { throw 'Kokoro model download or checksum verification failed.' }
 Write-Output 'Offline audio build tools are ready. Run tools/audio/generate.py with the project-local Python.'

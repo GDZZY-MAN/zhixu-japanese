@@ -17,13 +17,13 @@ import re
 import shutil
 import subprocess
 import sys
-import tempfile
 import time
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[2]
 TOOL_ROOT = Path(__file__).resolve().parent
-ENGINE_VERSION = "open-jtalk-mei-matched-reading-mp3-24000-48k-v2"
+sys.path.insert(0, str(TOOL_ROOT))
+ENGINE_VERSION = "kokoro-v1.0-int8-jf_alpha-speed095-mp3-24000-48k-v2"
 
 
 def spoken_form(kana: str) -> str:
@@ -43,8 +43,9 @@ def katakana(value: str) -> str:
 
 
 def synthesis_text(word: dict) -> tuple[str, str]:
-    """Keep dictionary pitch accent only when the dictionary reading matches."""
+    """Use spelling only when both Japanese dictionaries agree with source kana."""
     import pyopenjtalk
+    from neural import dictionary_reading
 
     kana = spoken_form(word["kana"])
     written = str(word.get("written") or kana).strip()
@@ -52,7 +53,7 @@ def synthesis_text(word: dict) -> tuple[str, str]:
         return kana, "kana"
     features = pyopenjtalk.run_frontend(written)
     reading = "".join(feature.get("read", "") for feature in features)
-    if katakana(reading) == katakana(kana):
+    if katakana(reading) == katakana(kana) and katakana(dictionary_reading(written)) == katakana(kana):
         return written, "dictionary"
     return kana, "kana"
 
@@ -73,42 +74,27 @@ def valid_mp3(path: Path) -> bool:
     return header == b"ID3" or (len(header) >= 2 and header[0] == 0xFF and header[1] & 0xE0 == 0xE0)
 
 
-def prepare_voice() -> None:
-    """HTS's Windows C fopen cannot read UTF-8 paths containing CJK names."""
-    import pyopenjtalk
-
-    source = Path(pyopenjtalk.__file__).resolve().parent / "htsvoice" / "mei_normal.htsvoice"
-    if os.name == "nt" and not str(source).isascii():
-        staging = Path(tempfile.gettempdir()) / "kotoba-audio-build" / file_digest(source)[:16]
-        staging.mkdir(parents=True, exist_ok=True)
-        voice = staging / "mei_normal.htsvoice"
-        if not voice.exists() or voice.stat().st_size != source.stat().st_size:
-            # Parent preparation runs before workers; avoid rename across a
-            # virtualized Windows sandbox temp volume.
-            shutil.copyfile(source, voice)
-        if not str(voice).isascii():
-            raise RuntimeError("HTS needs an ASCII temporary path on Windows. Set TMP to an ASCII directory.")
-        pyopenjtalk.DEFAULT_HTS_VOICE = str(voice).encode("ascii")
-
-
 def synthesize_job(job: tuple[str, str]) -> tuple[str, str, float]:
     import imageio_ffmpeg
     import numpy as np
-    import pyopenjtalk
+    from neural import synthesize
 
     spoken, destination_string = job
     destination = Path(destination_string)
     if valid_mp3(destination):
         return spoken, str(destination), 0.0
-    prepare_voice()
-    samples, sample_rate = pyopenjtalk.tts(spoken)
+    samples, sample_rate = synthesize(spoken)
     samples = np.asarray(samples)
     if samples.size == 0 or not np.all(np.isfinite(samples)):
         raise RuntimeError(f"Synthesis returned invalid samples for {spoken!r}")
     peak = float(np.max(np.abs(samples)))
-    if peak < 10:
+    if peak < 0.001:
         raise RuntimeError(f"Synthesis returned silent audio for {spoken!r}")
-    pcm = np.clip(samples, -32768, 32767).astype("<i2").tobytes()
+    # Gentle level consistency, without clipping or altering the speaker's pitch.
+    samples = samples * min(2.0, 0.85 / peak)
+    # Leave a small margin so short initial/final consonants are not cut off.
+    samples = np.pad(samples, (int(sample_rate * 0.06), int(sample_rate * 0.10)))
+    pcm = np.clip(samples * 32767, -32768, 32767).astype("<i2").tobytes()
     temporary = destination.with_suffix(".tmp.mp3")
     command = [
         imageio_ffmpeg.get_ffmpeg_exe(),
@@ -134,28 +120,20 @@ def write_json_atomic(path: Path, value: object) -> None:
 
 
 def write_credits(output: Path) -> None:
-    import pyopenjtalk
-
-    source_root = Path(pyopenjtalk.__file__).resolve().parent
-    voice_license = source_root / "htsvoice" / "LICENSE_mei_normal.htsvoice"
-    if not voice_license.exists():
-        raise RuntimeError(f"Expected Mei voice license is missing: {voice_license}")
-    shutil.copyfile(voice_license, output / "LICENSE-Mei.txt")
+    from neural import MODEL_ROOT
+    shutil.copyfile(MODEL_ROOT / "LICENSE", output / "LICENSE-Kokoro.txt")
     notice = """离线日语单词发音 / Offline Japanese word recordings
 
-这些单词音频由 Open JTalk 与 HTS Voice “Mei” 在开发阶段合成。
+这些单词音频由 Kokoro-82M v1.0 日语神经语音在开发阶段本地合成。
 They are synthesized recordings, not human-recorded pronunciations.
 
-HTS Voice “Mei”
-Released by MMDAgent Project Team.
-Copyright (c) 2009–2013 Nagoya Institute of Technology,
-Department of Computer Science.
-Voice model license: Creative Commons Attribution 3.0.
-https://creativecommons.org/licenses/by/3.0/
-https://github.com/r9y9/pyopenjtalk/tree/master/pyopenjtalk/htsvoice
-See LICENSE-Mei.txt for the model's full notice.
+Model: hexgrad / Kokoro-82M v1.0 (INT8 ONNX export by thewh1teagle).
+Japanese voice: jf_alpha. Synthesis speed: 0.95; original pitch retained.
+Model license: Apache License 2.0 (see LICENSE-Kokoro.txt).
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx
+Japanese phonemes: Misaki / cutlet; reading checks: Open JTalk.
 
-Generated with Open JTalk / pyopenjtalk-plus.
 The original authors do not endorse this application.
 """
     (output / "NOTICE.txt").write_text(notice, encoding="utf-8")
@@ -171,8 +149,12 @@ def main() -> int:
     parser.add_argument("--workers", type=int, default=min(4, os.cpu_count() or 1))
     parser.add_argument("--limit", type=int, default=0, help="Generate only a small sample; manifest.complete remains false.")
     args = parser.parse_args()
+    from neural import check_assets
+    check_assets()
     source = args.input.resolve()
     output = args.output.resolve()
+    if args.limit and output == (ROOT / "dist/audio").resolve():
+        parser.error("Samples need a separate --output directory; dist/audio must remain a complete pack.")
     output.mkdir(parents=True, exist_ok=True)
     cache = TOOL_ROOT / "cache" / ENGINE_VERSION
     cache.mkdir(parents=True, exist_ok=True)
@@ -186,8 +168,7 @@ def main() -> int:
     if len({word["id"] for word in words}) != len(words):
         raise ValueError("Input contains duplicate word IDs.")
     import pyopenjtalk
-    # Prepare native resources before dictionary checks or worker startup.
-    prepare_voice()
+    # Prepare dictionary resources before worker startup.
     pyopenjtalk.run_frontend("テスト")
     groups: dict[str, list[dict]] = {}
     pronunciation_audit: list[dict] = []
@@ -245,22 +226,23 @@ def main() -> int:
     ordered_entries = [entries[word["id"]] for word in words if word["id"] in entries]
     manifest = {
         "version": "1",
-        "engine": "Open JTalk / Mei",
+        "engine": "Kokoro-82M v1.0 / jf_alpha",
         "engineVersion": ENGINE_VERSION,
-        "license": "CC BY 3.0",
-        "attribution": "HTS Voice Mei — MMDAgent Project Team; Nagoya Institute of Technology (2009–2013).",
+        "license": "Apache-2.0 (voice model)",
+        "attribution": "hexgrad / Kokoro-82M; ONNX export by thewh1teagle; Japanese voice jf_alpha.",
+        "synthesis": {"voice": "jf_alpha", "speed": 0.95, "pitch": "original"},
         "format": {"codec": "mp3", "sampleRate": 24000, "channels": 1, "bitrate": 48000},
         "complete": not errors and len(ordered_entries) == expected_words and file_digest(source) == source_hash,
         "sourceSha256": source_hash,
         "expectedWords": expected_words,
         "packages": {
             name: importlib.metadata.version(name)
-            for name in ["pyopenjtalk-plus", "imageio-ffmpeg"]
+            for name in ["pyopenjtalk-plus", "imageio-ffmpeg", "kokoro-onnx", "misaki", "onnxruntime", "unidic-lite"]
         },
         "pronunciation": {
             "dictionaryMatches": sum(row["basis"] == "dictionary" for row in pronunciation_audit),
             "kanaFallbacks": sum(row["basis"] == "kana" for row in pronunciation_audit),
-            "policy": "Use dictionary spelling/accent only if its reading matches supplied kana; otherwise use explicit kana.",
+            "policy": "Use spelling only when Open JTalk and UniDic readings match supplied kana; otherwise synthesize explicit kana. Pitch accent is model-predicted, not certified.",
         },
         "entries": ordered_entries,
     }

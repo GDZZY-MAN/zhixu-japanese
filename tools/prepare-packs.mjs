@@ -9,6 +9,7 @@ const root = fileURLToPath(new URL('../dist/', import.meta.url));
 const source = JSON.parse(await fs.readFile(path.join(root,'data/words.json'),'utf8'));
 const words = Array.isArray(source) ? source : source.words;
 const audioIndex = JSON.parse(await fs.readFile(path.join(root,'audio/index.json'),'utf8'));
+if (audioIndex.complete !== true) throw new Error('Offline audio is incomplete. Finish generating the full word pack before building.');
 const audioEntries = new Map(audioIndex.entries.map(entry => [entry.id,entry]));
 const digest = buffer => createHash('sha256').update(buffer).digest('hex');
 const sharedPaths = ['data/words.json','data/attribution.json'];

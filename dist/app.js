@@ -1,5 +1,6 @@
 import { emptyState, eligibleWords, statsFor, startSession, gradeWord, recordPractice, dayKey, isExam } from './lib/scheduler.js';
-import { readState, updateState } from './lib/storage.js';
+import { readView, updateState, switchProfile, syncSnapshot } from './lib/storage.js';
+import { accountRequest, syncAccount } from './lib/accounts.js';
 import { createBackup, validateBackup } from './lib/backup.js';
 import { buildPractice, PRACTICE_MODES } from './lib/practice.js';
 import { loadWords, loadPackManifest, offlineStatus, downloadPack } from './lib/content.js';
@@ -16,10 +17,12 @@ let modal = null, practice = null, storageError = '', packManifest = null, packS
 let download = null, installPrompt = null, registration = null;
 let actionLock = false, mutationQueue = Promise.resolve(), returnFocus = null, toastTimer, reloadForUpdate = false;
 let hasReadableState = false;
+let profile = null, accountBusy = false, accountAvailable = null, accountPreview = false, accountStatus = '', lastSyncAt = null;
+let accountSyncPromise = null, accountSyncTimer;
 const player = new Audio();
 player.preload = 'none';
 
-const context = () => ({ state, words, byId, route, dataVersion, query, wordFilter, wordLimit, stats: statsFor(state, words), storageError, packManifest, packStatus, download, practice, installPrompt });
+const context = () => ({ state, words, byId, route, dataVersion, query, wordFilter, wordLimit, stats: statsFor(state, words), storageError, packManifest, packStatus, download, practice, installPrompt, account: { profile, preview: accountPreview, available: accountAvailable, busy: accountBusy || Boolean(accountSyncPromise), status: accountStatus, lastSyncAt } });
 
 function toast(message) {
   const element = document.getElementById('toast');
@@ -56,6 +59,11 @@ function render({ preserveFocus = true } = {}) {
 
 function renderOverlay(focus = true) {
   const previous = overlay.querySelector('.dialog');
+  const form = previous?.querySelector('#account-form');
+  const formDraft = form ? [...form.elements].filter(input => input.name && input.name !== 'mode').map(input => ({ name: input.name, value: input.value, checked: input.checked })) : null;
+  const formError = form?.querySelector('#account-form-error')?.textContent ?? '';
+  const formFocus = form?.contains(document.activeElement) ? document.activeElement.id : null;
+  const formSelection = formFocus && ['text', 'password'].includes(document.activeElement.type) ? [document.activeElement.selectionStart, document.activeElement.selectionEnd] : null;
   overlay.classList.toggle('updating-dialog', Boolean(previous));
   const bodyScroll = previous?.querySelector('.dialog-content')?.scrollTop ?? 0;
   const scrollTop = previous?.scrollTop ?? 0;
@@ -65,12 +73,22 @@ function renderOverlay(focus = true) {
   app.inert = Boolean(modal);
   const dialog = overlay.querySelector('.dialog');
   if (!dialog) return;
+  if (formDraft && modal?.type === 'account') {
+    for (const draft of formDraft) {
+      const input = dialog.querySelector('form')?.elements.namedItem(draft.name);
+      if (input) { input.value = draft.value; if (input.type === 'checkbox') input.checked = draft.checked; }
+    }
+    dialog.querySelector('[type="submit"]').disabled = accountBusy || accountAvailable !== true;
+    dialog.querySelector('#account-form-error').textContent = formError;
+    const input = formFocus && document.getElementById(formFocus);
+    if (input) { input.focus(); if (formSelection) input.setSelectionRange(...formSelection); return; }
+  }
   if (!focus) {
     dialog.scrollTop = scrollTop;
     dialog.querySelector('.dialog-content').scrollTop = bodyScroll;
   }
   const target = !focus && focusedAction && dialog.querySelector(`[data-action="${CSS.escape(focusedAction)}"]`);
-  (target || dialog).focus({ preventScroll: true });
+  (target || (focus && modal?.type === 'account' ? dialog.querySelector('#account-username') : null) || dialog).focus({ preventScroll: true });
 }
 
 function openModal(next) {
@@ -133,14 +151,16 @@ function savingError(error) {
 }
 
 function commit(mutate, { redraw = true } = {}) {
+  const expectedProfile = profile?.id ?? null;
   const pending = mutationQueue.catch(() => {}).then(async () => {
-    const saved = await updateState(mutate);
+    const saved = await updateState(mutate, expectedProfile);
     if (state.settings.exam !== saved.settings.exam) packStatus = { ready: false };
     state = saved;
     hasReadableState = true;
     storageError = '';
     if (redraw) render();
     try { stateChannel?.postMessage('saved'); } catch { /* Visibility refresh remains available. */ }
+    scheduleAccountSync();
   }).catch(error => {
     savingError(error);
     throw error;
@@ -151,13 +171,19 @@ function commit(mutate, { redraw = true } = {}) {
 
 function syncState() {
   const pending = mutationQueue.catch(() => {}).then(async () => {
-    const saved = await readState();
+    const view = await readView(), saved = view.state;
+    const identityChanged = (profile?.id ?? null) !== (view.profile?.id ?? null);
+    profile = view.profile;
+    if (identityChanged) {
+      dismissModal(); practice = null; query = ''; wordFilter = 'all'; lastSyncAt = null;
+      accountStatus = profile ? '记录已切换，等待同步。' : '当前为游客记录。';
+    }
     const changed = JSON.stringify(saved) !== JSON.stringify(state) || Boolean(storageError);
     if (state.settings.exam !== saved.settings.exam) packStatus = { ready: false };
     state = saved;
     hasReadableState = true;
     storageError = '';
-    if (changed) render();
+    if (changed || identityChanged) render();
     await refreshStatus();
   }).catch(error => { savingError(error); throw error; });
   mutationQueue = pending;
@@ -283,6 +309,7 @@ async function playWord(id, speed = 1, automatic = false) {
   stopAudio();
   const path = typeof word.audio === 'string' ? word.audio : word.audio?.path ?? `audio/${word.id}.mp3`;
   player.src = new URL(path, location.href).href;
+  player.preservesPitch = true;
   player.playbackRate = speed;
   player.dataset.wordId = id;
   try {
@@ -401,7 +428,145 @@ function applyContent(content) {
   dataVersion = packManifest?.version ?? content.version;
 }
 
+function scheduleAccountSync() {
+  clearTimeout(accountSyncTimer);
+  if (!profile) return;
+  accountStatus = navigator.onLine ? '本机已保存，等待同步。' : '当前离线，记录已保存到本机，联网后同步。';
+  accountSyncTimer = setTimeout(() => flushAccountSync(), 1200);
+}
+
+async function flushAccountSync() {
+  clearTimeout(accountSyncTimer);
+  if (!profile || accountBusy || accountSyncPromise) return accountSyncPromise;
+  if (!navigator.onLine) { accountStatus = '当前离线，记录已保存到本机，联网后同步。'; render(); return; }
+  const id = profile.id;
+  accountStatus = '正在同步…';
+  accountSyncPromise = (async () => {
+    try {
+      await mutationQueue.catch(() => {});
+      const result = await syncAccount(id);
+      if (profile?.id !== id) return;
+      accountAvailable = true;
+      lastSyncAt = result.lastSyncAt;
+      accountStatus = result.pending ? '本机有新记录，正在继续同步。' : '学习记录已同步。';
+      await syncState();
+      try { stateChannel?.postMessage('saved'); } catch { /* Refresh on visibility remains available. */ }
+      if (result.pending) accountSyncTimer = setTimeout(() => flushAccountSync(), 1200);
+    } catch (error) {
+      if (profile?.id === id) accountStatus = readableError(error);
+    } finally { accountSyncPromise = null; if (words.length) render(); }
+  })();
+  render();
+  return accountSyncPromise;
+}
+
+async function checkAccountService() {
+  try {
+    const result = await accountRequest('session');
+    accountAvailable = result.accountsEnabled === true || result.accountPreview === true;
+    accountPreview = result.accountPreview === true;
+    if (profile) {
+      const snapshot = await syncSnapshot(profile.id); lastSyncAt = snapshot.lastSyncAt;
+      if (result.user?.id === profile.id) scheduleAccountSync();
+      else accountStatus = '请重新登录以继续同步，本机记录仍然保留。';
+    }
+  } catch (error) {
+    accountAvailable = navigator.onLine ? false : null;
+    accountStatus = profile ? '暂时无法连接账号服务，本机记录仍可继续使用。' : '当前未连接账号服务，可继续游客学习。';
+  }
+  render();
+}
+
+async function authenticate(form) {
+  if (accountBusy) return;
+  const values = new FormData(form), errorBox = form.querySelector('[role="alert"]');
+  const register = values.get('mode') === 'register';
+  const confirmation = form.querySelector('#account-confirm-password');
+  if (register && values.get('password') !== values.get('confirmPassword')) {
+    confirmation.setCustomValidity('两次输入的密码不一致，请重新确认。');
+    confirmation.reportValidity();
+    return;
+  }
+  const expectedProfile = profile?.id ?? null;
+  accountBusy = true;
+  form.setAttribute('aria-busy', 'true');
+  form.querySelector('button[type="submit"]').disabled = true;
+  form.querySelector('button[type="submit"]').textContent = register ? '正在创建…' : '正在登录…';
+  for (const button of form.querySelectorAll('[role="tab"], .account-password-toggle')) button.disabled = true;
+  errorBox.textContent = '';
+  try {
+    await mutationQueue.catch(() => {});
+    await accountSyncPromise;
+    const result = await accountRequest(register ? 'register' : 'login', { username: values.get('username'), password: values.get('password') });
+    await switchProfile(result.user, { includeGuest: values.get('includeGuest') === 'on', expectedProfile });
+    dismissModal(); history.replaceState(null, '');
+    await syncState();
+    accountBusy = false; accountAvailable = true;
+    await flushAccountSync();
+    toast('已登录，游客记录与账号记录分别保存。');
+  } catch (error) {
+    const currentError = overlay.querySelector('#account-form-error');
+    if (currentError) currentError.textContent = readableError(error);
+    else toast(readableError(error));
+  } finally {
+    accountBusy = false;
+    const current = overlay.querySelector('#account-form');
+    if (current) {
+      current.setAttribute('aria-busy', 'false');
+      current.querySelector('[type="submit"]').disabled = accountAvailable !== true;
+      current.querySelector('[type="submit"]').textContent = current.elements.namedItem('mode').value === 'register' ? '创建账号' : '登录';
+      for (const button of current.querySelectorAll('[role="tab"], .account-password-toggle')) button.disabled = false;
+    } else render();
+  }
+}
+
+async function logoutAccount() {
+  if (accountBusy || !profile) return;
+  if (!navigator.onLine) return toast('退出登录需要联网。本机记录仍会保留。');
+  accountBusy = true; const id = profile.id;
+  try {
+    await mutationQueue.catch(() => {}); await accountSyncPromise;
+    // An expired session is already logged out. Do not delete another tab's session.
+    try { await accountRequest('logout', { userId: id }); }
+    catch (error) { if (error.status !== 401) throw error; }
+    await switchProfile(null, { expectedProfile: id });
+    await syncState();
+    toast('已退出，回到原来的游客记录。');
+    try { stateChannel?.postMessage('saved'); } catch { /* Optional cross-tab channel. */ }
+  } finally { accountBusy = false; render(); }
+}
+
+document.addEventListener('submit', event => {
+  if (event.target.id === 'account-form') { event.preventDefault(); authenticate(event.target); }
+});
+
 async function action(name, button) {
+  if (name === 'account-mode') {
+    if (modal?.type !== 'account' || accountBusy || !['login', 'register'].includes(button.dataset.mode)) return;
+    modal.mode = button.dataset.mode; modal.showPassword = false;
+    const error = overlay.querySelector('#account-form-error');
+    if (error) error.textContent = '';
+    renderOverlay(false);
+    document.getElementById(`account-tab-${modal.mode}`)?.focus({ preventScroll: true });
+    return;
+  }
+  if (name === 'account-password-toggle') {
+    if (modal?.type !== 'account' || accountBusy) return;
+    modal.showPassword = !modal.showPassword;
+    for (const input of overlay.querySelectorAll('#account-password, #account-confirm-password')) input.type = modal.showPassword ? 'text' : 'password';
+    button.textContent = modal.showPassword ? '隐藏' : '显示';
+    button.setAttribute('aria-label', modal.showPassword ? '隐藏密码' : '显示密码');
+    button.setAttribute('aria-pressed', String(modal.showPassword));
+    return;
+  }
+  if (name === 'account-login') {
+    openModal({ type: 'account', mode: 'login', showPassword: false });
+    if (accountAvailable !== true) await checkAccountService();
+    return;
+  }
+  if (name === 'account-retry') return checkAccountService();
+  if (name === 'account-sync') return flushAccountSync();
+  if (name === 'account-logout') return logoutAccount();
   if (name === 'focus-search') {
     changeRoute('words');
     const input = document.getElementById('word-search');
@@ -480,6 +645,10 @@ document.addEventListener('click', event => {
 });
 
 document.addEventListener('input', event => {
+  if (['account-password', 'account-confirm-password'].includes(event.target.id)) {
+    const confirmation = overlay.querySelector('#account-confirm-password');
+    if (confirmation) confirmation.setCustomValidity('');
+  }
   if (event.target.matches('input[data-setting]:not([type="checkbox"])')) event.target.dataset.inputDraft = 'true';
   if (event.target.id === 'word-search') {
     query = event.target.value;
@@ -520,6 +689,13 @@ document.addEventListener('change', event => {
 });
 
 document.addEventListener('keydown', event => {
+  if (event.target.matches('[data-action="account-mode"]') && ['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) {
+    event.preventDefault();
+    const mode = event.key === 'Home' ? 'login' : event.key === 'End' ? 'register' : event.target.dataset.mode === 'login' ? 'register' : 'login';
+    const button = document.getElementById(`account-tab-${mode}`);
+    if (button) action('account-mode', button).catch(error => toast(readableError(error)));
+    return;
+  }
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k' && !modal) {
     event.preventDefault();
     action('focus-search').catch(error => toast(readableError(error)));
@@ -564,7 +740,7 @@ addEventListener('popstate', () => {
   restoreDialogFromHistory();
 });
 addEventListener('hashchange', () => { const next = location.hash.slice(1); if (['today','words','practice','mine'].includes(next) && route !== next) { route = next; closeModal(); render(); } });
-addEventListener('online', () => { refreshStatus(); toast('已连接网络。需要时可以继续准备离线内容。'); });
+addEventListener('online', () => { refreshStatus(); checkAccountService(); toast('已连接网络。需要时可以继续准备离线内容。'); });
 addEventListener('offline', () => { render(); toast(packStatus.ready ? '已经离线，已下载的内容仍可继续学习。' : '当前离线，部分发音可能需要先下载。'); });
 addEventListener('beforeinstallprompt', event => { event.preventDefault(); installPrompt = event; });
 addEventListener('appinstalled', () => { installPrompt = null; toast('已添加到桌面，请从桌面图标打开并完成离线准备。'); });
@@ -576,7 +752,7 @@ setInterval(() => { if (words.length && !modal && route === 'today' && !download
 
 async function boot() {
   const contentPromise = loadWords();
-  const storagePromise = readState().then(saved => { hasReadableState = true; return saved; }).catch(error => { storageError = `当前浏览器无法读取学习记录：${readableError(error)} 请使用普通浏览模式或重新读取记录，原有数据未被覆盖。`; return emptyState(); });
+  const storagePromise = readView().then(view => { profile = view.profile; hasReadableState = true; return view.state; }).catch(error => { storageError = `当前浏览器无法读取学习记录：${readableError(error)} 请使用普通浏览模式或重新读取记录，原有数据未被覆盖。`; return emptyState(); });
   const manifestPromise = loadPackManifest().catch(() => null);
   if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('./sw.js', { type: 'module', updateViaCache: 'none' }).then(value => {
     registration = value;
@@ -596,9 +772,11 @@ async function boot() {
     restoreDialogFromHistory();
     await refreshStatus();
     activateWaitingUpdate();
+    checkAccountService();
   } catch (error) {
     app.innerHTML = `<div class="fatal"><div class="brand-mark">知</div><h1 style="margin-top:20px">页面加载失败</h1><p>${e(readableError(error))}</p><button class="button" id="retry-boot">重新加载</button></div>`;
     document.getElementById('retry-boot').onclick = () => location.reload();
   }
 }
 boot();
+setInterval(() => { if (profile && !modal && document.visibilityState === 'visible') flushAccountSync(); }, 30_000);

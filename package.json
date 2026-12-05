@@ -1,6 +1,6 @@
 {
   "name": "kotoba-cjt",
-  "version": "1.1.3",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "JLPT N5～N1 离线日语背词 PWA",
@@ -10,15 +10,18 @@
   "scripts": {
     "dev": "node tools/serve.mjs",
     "start": "node tools/serve.mjs",
+    "preview:accounts": "node tools/serve-accounts.mjs",
     "build": "node tools/tasks.mjs build",
     "validate": "node tools/tasks.mjs validate",
     "test": "node --test test/*.test.mjs",
     "check": "node tools/check.mjs",
     "prepare:packs": "node tools/prepare-packs.mjs",
     "test:browser": "node tools/test-browser.mjs",
+    "test:accounts": "node test/accounts-browser.mjs",
     "build:portable": "node tools/tasks.mjs portable",
     "test:portable": "node tools/test-portable-startup.mjs",
-    "build:jlpt": "node tools/jlpt/build.mjs"
+    "build:jlpt": "node tools/jlpt/build.mjs",
+    "start:accounts": "node tools/serve-account-api.mjs"
   },
   "devDependencies": {
     "playwright": "1.65.1"

@@ -141,7 +141,7 @@ function logError(logger, error, request) {
   }
 }
 
-export function createStaticServer({ root, logger = console } = {}) {
+export function createStaticServer({ root, logger = console, apiHandler } = {}) {
   if (typeof root !== 'string' || !root) throw new TypeError('A static root directory is required');
   const requestedRoot = path.resolve(root);
   const rootPromise = fs.realpath(requestedRoot).then(async realRoot => {
@@ -154,7 +154,10 @@ export function createStaticServer({ root, logger = console } = {}) {
   rootPromise.catch(() => {});
 
   const server = http.createServer((request, response) => {
-    void handleRequest(request, response).catch(error => {
+    void (async () => {
+      if (apiHandler && request.url?.split('?')[0].startsWith('/api/')) await apiHandler(request, response);
+      else await handleRequest(request, response);
+    })().catch(error => {
       logError(logger, error, request);
       if (response.destroyed || response.writableEnded) return;
       if (response.headersSent) response.destroy(error);

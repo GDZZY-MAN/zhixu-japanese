@@ -1,60 +1,58 @@
-# Offline word recordings
+# Offline Japanese neural recordings
 
-This build tool generates the PWA's Japanese word audio ahead of time with Open
-JTalk and HTS Voice Mei. It never calls an online speech API. The installed PWA
-plays ordinary MP3 files and needs neither Python nor a Japanese device voice.
+The word pack uses Kokoro-82M v1.0 (INT8 ONNX) with Japanese voice `jf_alpha`.
+Synthesis runs locally at build time, at 0.95 speed and the original pitch.
+The installed PWA only plays MP3 files; it needs no Python, device voice,
+online speech API, or model download.
 
-## Rebuild
+## Setup and rebuild
 
-Use Python 3.12 with the pinned requirements.txt installed in an isolated
-environment. On this checkout a project-local portable runtime is available.
-On a fresh Windows checkout, run tools/audio/setup.ps1 to install the same
-project-local runtime and dependencies; no system Python installation is needed.
+From the project root on Windows, run `tools/audio/setup.ps1`. This installs
+project-local Python 3.12, the pinned dependencies in requirements.txt, and the
+model assets. `setup_models.py` verifies their pinned SHA-256 hashes, including
+already downloaded files. Dependencies and model files stay under `vendor/`
+and are excluded from Git and site archives.
 
-    .\tools\audio\vendor\python\python.exe -m pip install -r .\tools\audio\requirements.txt
-    .\tools\audio\vendor\python\python.exe .\tools\audio\generate.py --workers 4
-    .\tools\audio\vendor\python\python.exe .\tools\audio\verify.py
-    .\tools\audio\vendor\python\python.exe .\tools\audio\test_pronunciation.py
+    .\tools\audio\vendor\python\python.exe tools/audio/generate.py --workers 4 --output tools/audio/cache/neural-pack
+    .\tools\audio\vendor\python\python.exe tools/audio/verify.py --manifest tools/audio/cache/neural-pack/index.json
+    .\tools\audio\vendor\python\python.exe tools/audio/test_pronunciation.py
 
-The input defaults to dist/data/words-source.json. Every entry needs a stable id
-and its Japanese kana reading. --input and --output override paths. --limit 8
-produces a small sample; its manifest is explicitly marked incomplete. Do not
-publish an incomplete manifest as a complete offline word pack.
+Generate and verify in the staging directory first. After successful checks,
+back up the old `dist/audio/`, replace it with the complete staged directory,
+then run `npm.cmd run build`, `npm.cmd test`, and `npm.cmd run test:browser`.
+Publish the entire release together. Existing installations can select
+“我的 → 检查更新” to download their selected level's new recordings.
 
-The generator:
+The generator's default input is `dist/data/words-source.json`; `--input` and
+`--output` override the paths. `--limit 12` produces a small sample with
+`complete: false`; always use a separate output directory for samples.
+Never publish an incomplete manifest as a complete offline word pack.
 
-- Checks the written word's dictionary reading against the source kana.
-- Uses the written word when those readings match, preserving dictionary pitch
-  distinctions such as 雨 versus 飴. Otherwise it synthesizes the explicit kana,
-  preventing a multi-reading kanji word from silently using another reading.
-- Uses the first alternative when the source lists multiple readings.
-- Includes optional kana in parentheses, such as (アル)バイト.
-- Caches recordings by selected synthesis text and synthesis-version
-  fingerprint, so a rerun resumes completed work.
-- Encodes mono MP3 at 24 kHz / 48 kbit/s.
-- Writes dist/audio/<word-id>.mp3, index.json, NOTICE.txt, and LICENSE-Mei.txt.
-  The manifest records every file's byte count and SHA-256.
-- Exits unsuccessfully if any reading failed. The complete flag becomes true
-  only when all input word IDs have recordings.
+## Pronunciation and audio
 
-verify.py hashes every output file and asks FFmpeg to decode the first eight
-and up to sixteen deterministically selected additional recordings. Pass
---decode-all for a full decode pass.
+- Preserve the listed kana reading. Use the written word only when both
+  Open JTalk and UniDic readings agree with the supplied kana; otherwise use
+  explicit kana. Optional kana are included; the first alternative is used.
+- Use Misaki's cutlet phonemes, matching the Kokoro v1.0 Japanese voices.
+  Keep normal Japanese text processing for greetings and particles.
+- Pitch accent is predicted by the neural model, not individually certified.
+  These are synthesized pronunciations, not recordings of a human teacher.
+- Leave short margins at both ends and apply bounded peak normalization.
+  Encode mono MP3 at 24 kHz / 48 kbit/s.
+- Cache by selected synthesis text and a version fingerprint including model,
+  voice, speed, processing, and encoding settings. Reruns resume completed work.
+- Write each stable word-ID MP3 and an index with byte counts and SHA-256.
+  Exit unsuccessfully on any missing/failed recording or changed input.
 
-## License and distribution
+`verify.py` checks every file's hash and decodes 24 representative recordings;
+`--decode-all` decodes all recordings. It also supports staged manifests.
+Each of the four inference workers uses two CPU threads to avoid oversubscription.
 
-Mei is credited to the MMDAgent Project Team / Nagoya Institute of Technology,
-Department of Computer Science (2009–2013), under CC BY 3.0. Retain the generated
-notice and license with the distributed recordings. The original authors do not
-endorse this app. These are synthesized pronunciations, not human recordings.
+## Sources and licensing
 
-The portable runtime, downloaded packages, FFmpeg binary, intermediate cache,
-and sample input are build tooling and must not be included in Site archives.
-Only dist/audio/ is needed at runtime.
-
-On Windows, the native HTS engine cannot open a UTF-8 voice filename containing
-CJK characters. The generator stages only the Mei voice file in an ASCII
-temporary directory before worker startup. Generated MP3 files and all
-persistent build dependencies remain in this project. The optional ONNX
-"Nani prediction" component is unnecessary because the source provides explicit
-kana readings; its import warning does not indicate a synthesis failure.
+Model: [hexgrad / Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M),
+Apache License 2.0. ONNX export and voice vectors:
+[thewh1teagle / kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx).
+Japanese text processing uses Misaki / cutlet and Open JTalk / UniDic.
+Retain `dist/audio/NOTICE.txt` and `LICENSE-Kokoro.txt` with the recordings.
+The original authors do not endorse this application.

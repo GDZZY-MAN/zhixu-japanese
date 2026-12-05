@@ -1,16 +1,13 @@
 离线日语单词发音 / Offline Japanese word recordings
 
-这些单词音频由 Open JTalk 与 HTS Voice “Mei” 在开发阶段合成。
+这些单词音频由 Kokoro-82M v1.0 日语神经语音在开发阶段本地合成。
 They are synthesized recordings, not human-recorded pronunciations.
 
-HTS Voice “Mei”
-Released by MMDAgent Project Team.
-Copyright (c) 2009–2013 Nagoya Institute of Technology,
-Department of Computer Science.
-Voice model license: Creative Commons Attribution 3.0.
-https://creativecommons.org/licenses/by/3.0/
-https://github.com/r9y9/pyopenjtalk/tree/master/pyopenjtalk/htsvoice
-See LICENSE-Mei.txt for the model's full notice.
+Model: hexgrad / Kokoro-82M v1.0 (INT8 ONNX export by thewh1teagle).
+Japanese voice: jf_alpha. Synthesis speed: 0.95; original pitch retained.
+Model license: Apache License 2.0 (see LICENSE-Kokoro.txt).
+https://huggingface.co/hexgrad/Kokoro-82M
+https://github.com/thewh1teagle/kokoro-onnx
+Japanese phonemes: Misaki / cutlet; reading checks: Open JTalk.
 
-Generated with Open JTalk / pyopenjtalk-plus.
 The original authors do not endorse this application.
