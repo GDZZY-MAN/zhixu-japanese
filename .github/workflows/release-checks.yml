@@ -1,0 +1,45 @@
+name: Release checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Unit and HTTP regression tests
+        run: npm test
+      - name: Verify checked-in release metadata
+        run: npm run check
+      - name: Reproduce production release
+        run: npm run build
+      - name: Install browser test runtimes
+        env:
+          PLAYWRIGHT_BROWSERS_PATH: .cache/playwright
+        run: npx playwright install --with-deps chromium webkit
+      - name: Browser acceptance tests
+        run: npm run test:browser
+      - name: Upload test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-test-results
+          path: test-results/
+          if-no-files-found: ignore
+      - name: Upload verified static release
+        uses: actions/upload-artifact@v4
+        with:
+          name: kotoba-static-release
+          path: dist/

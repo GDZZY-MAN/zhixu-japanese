@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-4.0",
+  "copyright": "© CC BY-SA 4.0 Stephen Kraus 2023–2026; greyindex community Chinese localization; CJT PWA editorial additions.",
+  "sources": [
+    {
+      "title": "Jitendex / JMdict 中文本地化",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "license": "CC-BY-SA-4.0",
+      "note": "中文释义和译文经社区模型翻译、复校；结构检查不等于人工语义核验。"
+    },
+    {
+      "title": "JMdict — Electronic Dictionary Research and Development Group",
+      "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "title": "Tatoeba Project contributors",
+      "url": "https://tatoeba.org/",
+      "license": "CC-BY-2.0-FR",
+      "note": "每条例句保留 Tatoeba 句子 ID 和原链接；中文译文来自上述社区本地化。"
+    },
+    {
+      "title": "Jonathan Waller / stephenmk JLPT 社区分级",
+      "url": "https://github.com/stephenmk/yomitan-jlpt-vocab",
+      "commit": "b062d4e38c4bdd0950ae1d4ec55f04b176182e03",
+      "license": "CC-BY-SA-4.0",
+      "note": "收录已具备中文释义、双语例句和明确 JMdict/读音匹配的学习词条；社区推定分级，非官方固定考纲。"
+    }
+  ],
+  "pinnedArchive": {
+    "sha256": "9872fc32d05e3f7ea9b5b70a253610e49d99b6eef7db519b96faad1bbec2b678",
+    "release": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4"
+  },
+  "generatedAt": "2026-11-27T17:37:26.134Z",
+  "coverage": {
+    "total": 7104,
+    "definitions": 7104,
+    "examples": 7104
+  },
+  "editorialExamples": 186,
+  "editorialMeanings": 41,
+  "upstreamReviewNotes": {
+    "words": 0,
+    "url": "https://github.com/greyindex/jitendex-yomitan-zh/blob/v2026.08.11-zh.4/reports/2026-09-27/uncertain.csv"
+  },
+  "notices": [
+    "收录已具备中文释义、双语例句和明确 JMdict/读音匹配的学习词条；社区推定分级，非官方固定考纲。",
+    "收录已具备中文释义、双语例句和明确 JMdict/读音匹配的学习词条；社区推定分级，非官方固定考纲。",
+    "收录已具备中文释义、双语例句和明确 JMdict/读音匹配的学习词条；社区推定分级，非官方固定考纲。",
+    "中文释义与大部分例句译文来自开放词典社区的模型本地化，并非逐条人工核验。项目补充与校订在词条中单独标记。",
+    "Tatoeba 例句保留原句链接与 CC BY 2.0 FR 许可；本项目编写的例句与衍生词库按 CC BY-SA 4.0 提供。"
+  ],
+  "licenseFiles": [
+    "data/licenses/jitendex-LICENSE.txt",
+    "data/licenses/jitendex-NOTICE.md",
+    "data/licenses/upstream-index.json",
+    "data/licenses/jlpt-LICENSE.txt",
+    "data/licenses/jlpt-README.md"
+  ],
+  "curriculum": {
+    "type": "JLPT",
+    "levels": [
+      "N5",
+      "N4",
+      "N3",
+      "N2",
+      "N1"
+    ],
+    "counts": {
+      "n5": 670,
+      "n4": 634,
+      "n3": 1695,
+      "n2": 1693,
+      "n1": 2800
+    },
+    "total": 7104,
+    "referenceEntries": 7849,
+    "excludedIncompleteEntries": 745,
+    "official": false
+  }
+}

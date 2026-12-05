@@ -1,0 +1,9 @@
+# Only the verified static release and dependency-free HTTP server enter the context.
+*
+!Dockerfile
+!.dockerignore
+!dist/
+!dist/**
+!tools/
+!tools/serve.mjs
+!tools/server.mjs

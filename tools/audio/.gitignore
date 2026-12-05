@@ -1,0 +1,7 @@
+vendor/
+cache/
+errors.json
+pronunciation-audit.json
+*.log
+*.tmp
+__pycache__/

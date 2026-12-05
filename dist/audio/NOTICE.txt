@@ -1,0 +1,16 @@
+离线日语单词发音 / Offline Japanese word recordings
+
+这些单词音频由 Open JTalk 与 HTS Voice “Mei” 在开发阶段合成。
+They are synthesized recordings, not human-recorded pronunciations.
+
+HTS Voice “Mei”
+Released by MMDAgent Project Team.
+Copyright (c) 2009–2013 Nagoya Institute of Technology,
+Department of Computer Science.
+Voice model license: Creative Commons Attribution 3.0.
+https://creativecommons.org/licenses/by/3.0/
+https://github.com/r9y9/pyopenjtalk/tree/master/pyopenjtalk/htsvoice
+See LICENSE-Mei.txt for the model's full notice.
+
+Generated with Open JTalk / pyopenjtalk-plus.
+The original authors do not endorse this application.

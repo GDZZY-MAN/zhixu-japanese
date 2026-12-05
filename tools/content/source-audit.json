@@ -1,0 +1,902 @@
+{
+  "sourceUrl": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+  "sourceEdition": "2023",
+  "sourceFileSha256": "a8d0c363dc0cf579ba4a5801ed7f97f47959f99c13d846a2fe0b0073cb99f7d1",
+  "pdfPages": 213,
+  "vocabularyPageRange": [
+    14,
+    126
+  ],
+  "syllabusClaimedCount": 4700,
+  "rawRows": 4708,
+  "uniqueRows": 4696,
+  "coreRows": 2070,
+  "extensionRows": 2626,
+  "duplicatesRemoved": 12,
+  "duplicates": [
+    {
+      "id": "cjt-26f9033ceb263b9d",
+      "kana": "アイスクリーム",
+      "written": "アイスクリーム",
+      "firstPage": 14,
+      "duplicatePage": 14,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-a215a1f3bbc41573",
+      "kana": "あいだ",
+      "written": "間",
+      "firstPage": 14,
+      "duplicatePage": 14,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-b65e775498bbdad8",
+      "kana": "あいて",
+      "written": "相手",
+      "firstPage": 14,
+      "duplicatePage": 15,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-8c95ceb3f124f434",
+      "kana": "あわれ",
+      "written": "哀れ",
+      "firstPage": 18,
+      "duplicatePage": 18,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-9e1bddfd10b8eff2",
+      "kana": "いか",
+      "written": "以下",
+      "firstPage": 19,
+      "duplicatePage": 19,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-faf91c1f845d3f86",
+      "kana": "いきいき",
+      "written": "生き生き",
+      "firstPage": 18,
+      "duplicatePage": 19,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-abca26d3485e0679",
+      "kana": "いき",
+      "written": "息",
+      "firstPage": 19,
+      "duplicatePage": 19,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-f43a89d343db00f6",
+      "kana": "いぎ",
+      "written": "意義",
+      "firstPage": 19,
+      "duplicatePage": 19,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-53db53093857aa0a",
+      "kana": "きゅうげき",
+      "written": "急激",
+      "firstPage": 38,
+      "duplicatePage": 38,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-1affb1b14242b2fc",
+      "kana": "そして",
+      "written": "そして",
+      "firstPage": 71,
+      "duplicatePage": 71,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-edf87a44f222d1d5",
+      "kana": "だんらく",
+      "written": "段落",
+      "firstPage": 77,
+      "duplicatePage": 77,
+      "coreConflict": false
+    },
+    {
+      "id": "cjt-f79382aab2c630bf",
+      "kana": "ちゅうい",
+      "written": "注意",
+      "firstPage": 79,
+      "duplicatePage": 79,
+      "coreConflict": false
+    }
+  ],
+  "skippedSectionHeadings": [
+    {
+      "page": 14,
+      "column": "left",
+      "raw": "あ"
+    },
+    {
+      "page": 18,
+      "column": "left",
+      "raw": "い"
+    },
+    {
+      "page": 21,
+      "column": "right",
+      "raw": "う"
+    },
+    {
+      "page": 24,
+      "column": "left",
+      "raw": "え"
+    },
+    {
+      "page": 24,
+      "column": "right",
+      "raw": "お"
+    },
+    {
+      "page": 28,
+      "column": "right",
+      "raw": "か"
+    },
+    {
+      "page": 37,
+      "column": "left",
+      "raw": "き"
+    },
+    {
+      "page": 40,
+      "column": "right",
+      "raw": "く"
+    },
+    {
+      "page": 42,
+      "column": "right",
+      "raw": "け"
+    },
+    {
+      "page": 46,
+      "column": "left",
+      "raw": "こ"
+    },
+    {
+      "page": 50,
+      "column": "right",
+      "raw": "さ"
+    },
+    {
+      "page": 54,
+      "column": "left",
+      "raw": "し"
+    },
+    {
+      "page": 65,
+      "column": "left",
+      "raw": "す"
+    },
+    {
+      "page": 66,
+      "column": "right",
+      "raw": "せ"
+    },
+    {
+      "page": 70,
+      "column": "left",
+      "raw": "そ"
+    },
+    {
+      "page": 73,
+      "column": "left",
+      "raw": "た"
+    },
+    {
+      "page": 77,
+      "column": "right",
+      "raw": "ち"
+    },
+    {
+      "page": 80,
+      "column": "left",
+      "raw": "つ"
+    },
+    {
+      "page": 83,
+      "column": "left",
+      "raw": "て"
+    },
+    {
+      "page": 85,
+      "column": "right",
+      "raw": "と"
+    },
+    {
+      "page": 90,
+      "column": "left",
+      "raw": "な"
+    },
+    {
+      "page": 92,
+      "column": "left",
+      "raw": "に"
+    },
+    {
+      "page": 92,
+      "column": "right",
+      "raw": "ぬ"
+    },
+    {
+      "page": 93,
+      "column": "right",
+      "raw": "ね"
+    },
+    {
+      "page": 95,
+      "column": "left",
+      "raw": "の"
+    },
+    {
+      "page": 95,
+      "column": "right",
+      "raw": "は"
+    },
+    {
+      "page": 101,
+      "column": "left",
+      "raw": "ひ"
+    },
+    {
+      "page": 103,
+      "column": "right",
+      "raw": "ふ"
+    },
+    {
+      "page": 106,
+      "column": "right",
+      "raw": "へ"
+    },
+    {
+      "page": 108,
+      "column": "left",
+      "raw": "ほ"
+    },
+    {
+      "page": 111,
+      "column": "left",
+      "raw": "ま"
+    },
+    {
+      "page": 112,
+      "column": "right",
+      "raw": "み"
+    },
+    {
+      "page": 114,
+      "column": "right",
+      "raw": "め"
+    },
+    {
+      "page": 115,
+      "column": "left",
+      "raw": "む"
+    },
+    {
+      "page": 117,
+      "column": "left",
+      "raw": "も"
+    },
+    {
+      "page": 118,
+      "column": "left",
+      "raw": "や"
+    },
+    {
+      "page": 118,
+      "column": "right",
+      "raw": "ゆ"
+    },
+    {
+      "page": 121,
+      "column": "left",
+      "raw": "よ"
+    },
+    {
+      "page": 122,
+      "column": "left",
+      "raw": "ら"
+    },
+    {
+      "page": 123,
+      "column": "left",
+      "raw": "り"
+    },
+    {
+      "page": 123,
+      "column": "right",
+      "raw": "る"
+    },
+    {
+      "page": 123,
+      "column": "right",
+      "raw": "れ"
+    },
+    {
+      "page": 124,
+      "column": "right",
+      "raw": "わ"
+    },
+    {
+      "page": 125,
+      "column": "left",
+      "raw": "ろ"
+    }
+  ],
+  "flags": {
+    "source-erratum-corrected": 40
+  },
+  "flaggedWords": [
+    {
+      "id": "cjt-8efcf18ffdbb8378",
+      "kana": "アピール",
+      "written": "アピール",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 17,
+        "column": "left",
+        "raw": "アヒール【appeal】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-1b6bc099e910c207",
+      "kana": "あまい",
+      "written": "甘い",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 16,
+        "column": "right",
+        "raw": "* あまい【廿い】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-f6499f86c81c81c7",
+      "kana": "あまえる",
+      "written": "甘える",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 16,
+        "column": "right",
+        "raw": "あまえる【廿える】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-708759fd74a07c81",
+      "kana": "あまやかす",
+      "written": "甘やかす",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 16,
+        "column": "right",
+        "raw": "あまやかす【廿やかす】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-0d1e7e7690d12522",
+      "kana": "うまい",
+      "written": "旨い",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 22,
+        "column": "right",
+        "raw": "* うまい【廿い・旨い】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-27ca321dd5fab905",
+      "kana": "えいきょう",
+      "written": "影響",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 24,
+        "column": "left",
+        "raw": "* えいきょう【影警】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-200b1a5a0130a3d8",
+      "kana": "オリンピック",
+      "written": "オリンピック",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 29,
+        "column": "left",
+        "raw": "オリンヒック【Olympic】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-4c7dca3093a84cf0",
+      "kana": "かじる",
+      "written": "齧る",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 33,
+        "column": "left",
+        "raw": "かじる【臨る】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-3598e3acf9efc440",
+      "kana": "かび",
+      "written": "黴",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 34,
+        "column": "left",
+        "raw": "かび【徽】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-fdfdd398725f494c",
+      "kana": "くふう",
+      "written": "工夫",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 42,
+        "column": "left",
+        "raw": "くふう【エ夫】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-4c0aaf0efac2cb53",
+      "kana": "コピー",
+      "written": "コピー",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 49,
+        "column": "right",
+        "raw": "* コヒー【copy】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-5f7f55830e45c0d3",
+      "kana": "コンピュータ",
+      "written": "コンピュータ",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 50,
+        "column": "right",
+        "raw": "* コンヒュータ(ー)【computer】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-6ec1f4c7c34b48fe",
+      "kana": "しきりに",
+      "written": "頻りに",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 54,
+        "column": "right",
+        "raw": "しきりに【仕切りに】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-8e893ffb95bf6f5c",
+      "kana": "しゅう",
+      "written": "州",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 59,
+        "column": "left",
+        "raw": "しゅう【小】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-402f40e7888fd080",
+      "kana": "ショッピング",
+      "written": "ショッピング",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 63,
+        "column": "left",
+        "raw": "ショッヒング【shopping】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-e886e23ac7ebf165",
+      "kana": "しわ",
+      "written": "皺",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 62,
+        "column": "right",
+        "raw": "しわ【霰】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-7c0be7e5bfbc97c3",
+      "kana": "じんこう",
+      "written": "人工",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 63,
+        "column": "right",
+        "raw": "じんこう【人エ】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-ed28bc1ee18b5f76",
+      "kana": "スピーカー",
+      "written": "スピーカー",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 67,
+        "column": "left",
+        "raw": "スヒーカー【speaker】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-f9216289d934f91c",
+      "kana": "スピーチ",
+      "written": "スピーチ",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 67,
+        "column": "left",
+        "raw": "スヒーチ【speech】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-e6f7fe032418597c",
+      "kana": "スピード",
+      "written": "スピード",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 67,
+        "column": "left",
+        "raw": "* スヒード【speed】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-7960ee73077d1d12",
+      "kana": "たとえる",
+      "written": "譬える",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 76,
+        "column": "left",
+        "raw": "たとえる【璧える】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-a80ceeb6f63d69ce",
+      "kana": "だます",
+      "written": "騙す",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 77,
+        "column": "left",
+        "raw": "だます【闊す】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-29c9d0dcac70736b",
+      "kana": "ちゅうしゃじょう",
+      "written": "駐車場",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 78,
+        "column": "right",
+        "raw": "* ちゅしゃじょう【駐車場】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-a7ee9e22ad06bfcd",
+      "kana": "つまずく",
+      "written": "躓く",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 82,
+        "column": "left",
+        "raw": "つまずく【蹟く】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-53a52b8ee6e58b3d",
+      "kana": "てんぷら",
+      "written": "天婦羅",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 85,
+        "column": "right",
+        "raw": "* てんぷら【天魅羅】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-6f5c0c881e22ad1a",
+      "kana": "のうぎょう",
+      "written": "農業",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 95,
+        "column": "left",
+        "raw": "* のうぎよう【農業】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-210d9e4cbf3e6568",
+      "kana": "パラリンピック",
+      "written": "パラリンピック",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 99,
+        "column": "right",
+        "raw": "パラリンヒック【paralympic】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-fcfe30fa8b2c9c18",
+      "kana": "ひく",
+      "written": "轢く",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 100,
+        "column": "right",
+        "raw": "ひく【礫く】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-cf83104fa3aba096",
+      "kana": "ひびく",
+      "written": "響く",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 103,
+        "column": "left",
+        "raw": "ひびく【警く】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-d337012da709965a",
+      "kana": "ピアノ",
+      "written": "ピアノ",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 101,
+        "column": "left",
+        "raw": "* ヒアノ【piano】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-9a57e341a389586f",
+      "kana": "ピクニック",
+      "written": "ピクニック",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 100,
+        "column": "right",
+        "raw": "ヒクニック【picnic】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-71a3a3e3a2416615",
+      "kana": "ピストル",
+      "written": "ピストル",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 100,
+        "column": "right",
+        "raw": "ヒストル【荷 pistol】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-371381a58ea0fde3",
+      "kana": "ピンク",
+      "written": "ピンク",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 103,
+        "column": "right",
+        "raw": "ヒンク【pink】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-e770e31aafc2e2ff",
+      "kana": "へそ",
+      "written": "臍",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 107,
+        "column": "right",
+        "raw": "へそ【謄】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-219db766004ba80f",
+      "kana": "まだ",
+      "written": "未だ",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 111,
+        "column": "right",
+        "raw": "* まだ【末だ】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-079d99ebe8a72609",
+      "kana": "みまん",
+      "written": "未満",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 114,
+        "column": "left",
+        "raw": "みまん【末満】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-ca45e9e66614b338",
+      "kana": "みらい",
+      "written": "未来",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 115,
+        "column": "left",
+        "raw": "* みらい【末来】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-a19ef2420c1a7743",
+      "kana": "めまい",
+      "written": "眩暈",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 116,
+        "column": "left",
+        "raw": "めまい【眩彙】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-cfe27395e78bf53d",
+      "kana": "ゆでる",
+      "written": "茹でる",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 120,
+        "column": "left",
+        "raw": "ゆでる【茄でる】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    },
+    {
+      "id": "cjt-df45d906f294756c",
+      "kana": "ワンピース",
+      "written": "ワンピース",
+      "source": {
+        "url": "https://cet.neea.edu.cn/res/Home/2304/c9be2343532610fa7c6700e7b1074ae9.pdf",
+        "page": 126,
+        "column": "right",
+        "raw": "ワンヒース【one-piece】"
+      },
+      "flags": [
+        "source-erratum-corrected"
+      ]
+    }
+  ],
+  "coreMappingBasis": "CJT4 syllabus selection principle: vocabulary bearing *; CJT6: complete vocabulary table. The vocabulary preface uses legacy 1–4/6 wording, retained here as a source inconsistency."
+}

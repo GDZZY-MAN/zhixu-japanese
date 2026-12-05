@@ -1,0 +1,162 @@
+{
+  "アヒール【appeal】": {
+    "corrected": "アピール【appeal】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* あまい【廿い】": {
+    "corrected": "* あまい【甘い】",
+    "reason": "Correct the source character 廿 (twenty) to 甘 in the ama- adjective/verb family."
+  },
+  "あまえる【廿える】": {
+    "corrected": "あまえる【甘える】",
+    "reason": "Correct the source character 廿 (twenty) to 甘 in the ama- adjective/verb family."
+  },
+  "あまやかす【廿やかす】": {
+    "corrected": "あまやかす【甘やかす】",
+    "reason": "Correct the source character 廿 (twenty) to 甘 in the ama- adjective/verb family."
+  },
+  "* うまい【廿い・旨い】": {
+    "corrected": "* うまい【旨い】",
+    "reason": "Use the valid alternate written form 旨い already present in the source; the source first form 廿い is erroneous."
+  },
+  "オリンヒック【Olympic】": {
+    "corrected": "オリンピック【Olympic】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* コヒー【copy】": {
+    "corrected": "* コピー【copy】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* コンヒュータ(ー)【computer】": {
+    "corrected": "* コンピュータ(ー)【computer】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "ショッヒング【shopping】": {
+    "corrected": "ショッピング【shopping】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "スヒーカー【speaker】": {
+    "corrected": "スピーカー【speaker】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "スヒーチ【speech】": {
+    "corrected": "スピーチ【speech】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* スヒード【speed】": {
+    "corrected": "* スピード【speed】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "パラリンヒック【paralympic】": {
+    "corrected": "パラリンピック【paralympic】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* ヒアノ【piano】": {
+    "corrected": "* ピアノ【piano】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "ヒクニック【picnic】": {
+    "corrected": "ピクニック【picnic】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "ヒストル【荷 pistol】": {
+    "corrected": "ピストル【荷 pistol】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "ヒンク【pink】": {
+    "corrected": "ピンク【pink】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "ワンヒース【one-piece】": {
+    "corrected": "ワンピース【one-piece】",
+    "reason": "Correct missing handakuten in a loanword to its standard Japanese spelling; retain the original source row for audit."
+  },
+  "* えいきょう【影警】": {
+    "corrected": "* えいきょう【影響】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "かじる【臨る】": {
+    "corrected": "かじる【齧る】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "かび【徽】": {
+    "corrected": "かび【黴】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "くふう【エ夫】": {
+    "corrected": "くふう【工夫】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "しきりに【仕切りに】": {
+    "corrected": "しきりに【頻りに】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "しゅう【小】": {
+    "corrected": "しゅう【州】",
+    "reason": "Editorial interpretation: printed しゅう【小】 is a source inconsistency. Preserve reading しゅう and normalize to 州 (state), consistent with its position before しゅう【週】. Original row remains available for review."
+  },
+  "しわ【霰】": {
+    "corrected": "しわ【皺】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "じんこう【人エ】": {
+    "corrected": "じんこう【人工】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "たとえる【璧える】": {
+    "corrected": "たとえる【譬える】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "だます【闊す】": {
+    "corrected": "だます【騙す】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "* ちゅしゃじょう【駐車場】": {
+    "corrected": "* ちゅうしゃじょう【駐車場】",
+    "reason": "Restore the missing long-vowel う in 駐車場 (ちゅうしゃじょう)."
+  },
+  "つまずく【蹟く】": {
+    "corrected": "つまずく【躓く】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "* てんぷら【天魅羅】": {
+    "corrected": "* てんぷら【天婦羅】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "* のうぎよう【農業】": {
+    "corrected": "* のうぎょう【農業】",
+    "reason": "Correct the full-size よ to small ょ in 農業 (のうぎょう)."
+  },
+  "ひく【礫く】": {
+    "corrected": "ひく【轢く】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "ひびく【警く】": {
+    "corrected": "ひびく【響く】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "へそ【謄】": {
+    "corrected": "へそ【臍】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "* まだ【末だ】": {
+    "corrected": "* まだ【未だ】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "みまん【末満】": {
+    "corrected": "みまん【未満】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "* みらい【末来】": {
+    "corrected": "* みらい【未来】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "めまい【眩彙】": {
+    "corrected": "めまい【眩暈】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  },
+  "ゆでる【茄でる】": {
+    "corrected": "ゆでる【茹でる】",
+    "reason": "Correct an erroneous source kanji to the standard Japanese spelling for the printed reading; dictionary matching reviewed."
+  }
+}

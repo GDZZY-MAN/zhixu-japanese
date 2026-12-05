@@ -1,0 +1,41 @@
+{
+  "commit": "b062d4e38c4bdd0950ae1d4ec55f04b176182e03",
+  "repository": "https://github.com/stephenmk/yomitan-jlpt-vocab",
+  "files": {
+    "README.md": {
+      "path": "README.md",
+      "sha256": "4efd40eecf18c01a61ca54d4c1731daa0756a384b0f4ade551b43914a087869a",
+      "bytes": 1596
+    },
+    "LICENSE.txt": {
+      "path": "LICENSE.txt",
+      "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+      "bytes": 20131
+    },
+    "n5.csv": {
+      "path": "original_data/n5.csv",
+      "sha256": "07dc6f197b51cc076c65c3c9f23218d10c2b67f76545f5c1c4d9e3750495533a",
+      "bytes": 24010
+    },
+    "n4.csv": {
+      "path": "original_data/n4.csv",
+      "sha256": "a14dcc7fdc02259b22331a486c6ff66df74c16472c8aeb5a0ebe7e5fa8ee8eb4",
+      "bytes": 24772
+    },
+    "n3.csv": {
+      "path": "original_data/n3.csv",
+      "sha256": "bd4d68c59cfee861351e1bdf9d99818e434392201eabbed4d3657225fe53a3ac",
+      "bytes": 88623
+    },
+    "n2.csv": {
+      "path": "original_data/n2.csv",
+      "sha256": "42a4413326e857d701dc9659b2711637ab612304a339fe0d09f4f0f042d3a214",
+      "bytes": 95356
+    },
+    "n1.csv": {
+      "path": "original_data/n1.csv",
+      "sha256": "7a58f0584e9ec2b0299ccb9b109f3bd03e08b90d129a714307c0a1cb72f07b32",
+      "bytes": 199103
+    }
+  }
+}

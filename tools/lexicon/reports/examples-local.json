@@ -1,0 +1,2765 @@
+[
+  {
+    "id": "cjt-d926c3678622927e",
+    "written": "自衛",
+    "kana": "じえい",
+    "meanings": [
+      "自卫"
+    ],
+    "pos": "名词·する动词·他动词·自动词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1317400"
+      ],
+      "matchedWritten": "自衛",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-64e8895e3293b6d9",
+    "written": "自習",
+    "kana": "じしゅう",
+    "meanings": [
+      "自学"
+    ],
+    "pos": "名词·する动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1317900"
+      ],
+      "matchedWritten": "自習",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-a0eca76ff1963208",
+    "written": "字引",
+    "kana": "じびき",
+    "meanings": [
+      "字典"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1315140"
+      ],
+      "matchedWritten": "字引",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b2a58db1c9bef133",
+    "written": "述語",
+    "kana": "じゅつご",
+    "meanings": [
+      "述语"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1340840"
+      ],
+      "matchedWritten": "述語",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-7c0be7e5bfbc97c3",
+    "written": "人工",
+    "kana": "じんこう",
+    "meanings": [
+      "人工",
+      "人造",
+      "人力"
+    ],
+    "pos": "名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1367380"
+      ],
+      "matchedWritten": "人工",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-1cb376e7a6d0ce7a",
+    "written": "水産",
+    "kana": "すいさん",
+    "meanings": [
+      "水产品",
+      "渔业"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1609990"
+      ],
+      "matchedWritten": "水産",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bc4c1387ea78c122",
+    "written": "垂直",
+    "kana": "すいちょく",
+    "meanings": [
+      "垂直的"
+    ],
+    "pos": "な形容词·の形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1370980"
+      ],
+      "matchedWritten": "垂直",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-a5457905c4052cdc",
+    "written": "透き通る",
+    "kana": "すきとおる",
+    "meanings": [
+      "透明的",
+      "看得透的",
+      "清澈的"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1450510"
+      ],
+      "matchedWritten": "透き通る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-4ed18c6752e79bc5",
+    "written": "掬う",
+    "kana": "すくう",
+    "meanings": [
+      "舀",
+      "舀出"
+    ],
+    "pos": "五段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1226200"
+      ],
+      "matchedWritten": "掬う",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-5206a4274f0e9f14",
+    "written": "ステレオタイプ",
+    "kana": "ステレオタイプ",
+    "meanings": [
+      "铅版（印刷用）"
+    ],
+    "pos": "名词·な形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1070680"
+      ],
+      "matchedWritten": "ステレオタイプ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-dbd9907cfe0f91a0",
+    "written": "スマートフォン",
+    "kana": "スマートフォン",
+    "meanings": [
+      "智能手机"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2304550"
+      ],
+      "matchedWritten": "スマートフォン",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-704eca007ccaad8b",
+    "written": "掏り",
+    "kana": "すり",
+    "meanings": [],
+    "pos": "",
+    "lexicalSource": null
+  },
+  {
+    "id": "cjt-99b9c73c705479a9",
+    "written": "図形",
+    "kana": "ずけい",
+    "meanings": [
+      "图形",
+      "形状"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1370380"
+      ],
+      "matchedWritten": "図形",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-56fe4897c1e66573",
+    "written": "背",
+    "kana": "せ",
+    "meanings": [
+      "身高",
+      "身材"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1472650"
+      ],
+      "matchedWritten": "背",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b9ccea954cff8c17",
+    "written": "赤外線",
+    "kana": "せきがいせん",
+    "meanings": [
+      "红外线",
+      "红外辐射"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1383370"
+      ],
+      "matchedWritten": "赤外線",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ae47b1e633f8273f",
+    "written": "世間",
+    "kana": "せけん",
+    "meanings": [
+      "世界",
+      "社会",
+      "人们",
+      "公众"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1373970"
+      ],
+      "matchedWritten": "世間",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-62742917cfccb383",
+    "written": "背中",
+    "kana": "せなか",
+    "meanings": [
+      "背部"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1472800"
+      ],
+      "matchedWritten": "背中",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-4f59bec703236320",
+    "written": "セロテープ",
+    "kana": "セロテープ",
+    "meanings": [
+      "玻璃纸胶带",
+      "胶带",
+      "Sellotape®"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1610840"
+      ],
+      "matchedWritten": "セロテープ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d917ec3ff7113b54",
+    "written": "専門",
+    "kana": "せんもん",
+    "meanings": [
+      "专业",
+      "专长",
+      "专门科目",
+      "专业领域",
+      "（自己的）领域",
+      "（自己的）专业"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1389880"
+      ],
+      "matchedWritten": "専門",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-91b4ac2bbe8ae4bd",
+    "written": "ゼミ",
+    "kana": "ゼミ",
+    "meanings": [
+      "研讨会"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1075160"
+      ],
+      "matchedWritten": "ゼミ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-fc69dbceb35655bf",
+    "written": "添う",
+    "kana": "そう",
+    "meanings": [
+      "满足（愿望、期望等）",
+      "满足",
+      "遵从",
+      "符合"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1440810"
+      ],
+      "matchedWritten": "添う",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-5027d3a5390735c9",
+    "written": "それなのに",
+    "kana": "それなのに",
+    "meanings": [
+      "然而",
+      "尽管如此",
+      "即便如此"
+    ],
+    "pos": "接续词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2055520"
+      ],
+      "matchedWritten": "それなのに",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b2dfa0a1dbf1318c",
+    "written": "算盤",
+    "kana": "そろばん",
+    "meanings": [
+      "算盘",
+      "日本算盘"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1596700"
+      ],
+      "matchedWritten": "算盤",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-24d3aafb603c2279",
+    "written": "増減",
+    "kana": "ぞうげん",
+    "meanings": [
+      "增减",
+      "波动"
+    ],
+    "pos": "名词·する动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1403200"
+      ],
+      "matchedWritten": "増減",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-52316e64e12c907f",
+    "written": "草履",
+    "kana": "ぞうり",
+    "meanings": [
+      "草履（日本式夹趾凉鞋）"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1402060"
+      ],
+      "matchedWritten": "草履",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d0b1e8a14d127a3a",
+    "written": "他",
+    "kana": "た",
+    "meanings": [
+      "其他"
+    ],
+    "pos": "副词·名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1949190"
+      ],
+      "matchedWritten": "他",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-c155f4e4c51789a0",
+    "written": "田",
+    "kana": "た",
+    "meanings": [
+      "稻田"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1442730"
+      ],
+      "matchedWritten": "田",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-83cbbbbc4a4b7291",
+    "written": "対する",
+    "kana": "たいする",
+    "meanings": [
+      "相对"
+    ],
+    "pos": "する动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1610160"
+      ],
+      "matchedWritten": "対する",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-a980c9b2b65c32ad",
+    "written": "煙草",
+    "kana": "たばこ",
+    "meanings": [
+      "烟草",
+      "香烟",
+      "雪茄"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1597150"
+      ],
+      "matchedWritten": "煙草",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-78965672453de096",
+    "written": "足袋",
+    "kana": "たび",
+    "meanings": [
+      "足袋"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1404920"
+      ],
+      "matchedWritten": "足袋",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0d3b9bb7da5f2698",
+    "written": "大小",
+    "kana": "だいしょう",
+    "meanings": [
+      "大小"
+    ],
+    "pos": "名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1414110"
+      ],
+      "matchedWritten": "大小",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-71951b383aab8c72",
+    "written": "抱く",
+    "kana": "だく",
+    "meanings": [
+      "抱在怀里（如婴儿）",
+      "拥抱"
+    ],
+    "pos": "五段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2844997"
+      ],
+      "matchedWritten": "抱く",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-c845c078e2d6981f",
+    "written": "団地",
+    "kana": "だんち",
+    "meanings": [
+      "多单元公寓",
+      "公寓群"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1419300"
+      ],
+      "matchedWritten": "団地",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-86de3662d43847f2",
+    "written": "チェンジ",
+    "kana": "チェンジ",
+    "meanings": [
+      "变化",
+      "改变"
+    ],
+    "pos": "名词·する动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1077650"
+      ],
+      "matchedWritten": "チェンジ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b215ad88d3b9d65b",
+    "written": "千切る",
+    "kana": "ちぎる",
+    "meanings": [
+      "撕碎",
+      "撕成碎片",
+      "撕破"
+    ],
+    "pos": "五段动词·他动词·后缀",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1389020"
+      ],
+      "matchedWritten": "千切る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-c0bb22753647d767",
+    "written": "縮める",
+    "kana": "ちぢめる",
+    "meanings": [
+      "缩短",
+      "减少",
+      "浓缩",
+      "收缩"
+    ],
+    "pos": "一段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1337570"
+      ],
+      "matchedWritten": "縮める",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bd171d8b108298c8",
+    "written": "チャット",
+    "kana": "チャット",
+    "meanings": [
+      "聊天"
+    ],
+    "pos": "名词·する动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1077940"
+      ],
+      "matchedWritten": "チャット",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-44a665354f4662aa",
+    "written": "中継",
+    "kana": "ちゅうけい",
+    "meanings": [
+      "中继",
+      "连接"
+    ],
+    "pos": "名词·する动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1424040"
+      ],
+      "matchedWritten": "中継",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ad35c10c526a84bc",
+    "written": "抽象",
+    "kana": "ちゅうしょう",
+    "meanings": [
+      "抽象"
+    ],
+    "pos": "名词·する动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1426190"
+      ],
+      "matchedWritten": "抽象",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-570cfef769a78492",
+    "written": "調味料",
+    "kana": "ちょうみりょう",
+    "meanings": [
+      "调味料",
+      "调味剂",
+      "调味品"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1429290"
+      ],
+      "matchedWritten": "調味料",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-23300ac231a6f796",
+    "written": "直流",
+    "kana": "ちょくりゅう",
+    "meanings": [
+      "直流"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1431600"
+      ],
+      "matchedWritten": "直流",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bf2ecbb173904aee",
+    "written": "序で",
+    "kana": "ついで",
+    "meanings": [
+      "机会",
+      "时机",
+      "偶然的机会"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1345470"
+      ],
+      "matchedWritten": "序で",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-e6585e43c9478a20",
+    "written": "次に",
+    "kana": "つぎに",
+    "meanings": [
+      "接下来",
+      "然后",
+      "之后"
+    ],
+    "pos": "接续词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2600340"
+      ],
+      "matchedWritten": "次に",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-31a298f60736d643",
+    "written": "漬物",
+    "kana": "つけもの",
+    "meanings": [
+      "腌菜"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1433700"
+      ],
+      "matchedWritten": "漬物",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bc940483b4bf87b1",
+    "written": "辛い",
+    "kana": "つらい",
+    "meanings": [
+      "痛苦的",
+      "苦涩的",
+      "令人心碎的",
+      "困难的（情感上）"
+    ],
+    "pos": "い形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1365860"
+      ],
+      "matchedWritten": "辛い",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ccaf96bb57a1c338",
+    "written": "連ねる",
+    "kana": "つらねる",
+    "meanings": [
+      "排成一排",
+      "排成一行"
+    ],
+    "pos": "一段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1559250"
+      ],
+      "matchedWritten": "連ねる",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9b0f51665fca0c50",
+    "written": "吊る",
+    "kana": "つる",
+    "meanings": [
+      "悬挂",
+      "悬吊",
+      "吊起",
+      "佩带（如剑）",
+      "安装（如搁板）"
+    ],
+    "pos": "五段动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1434020"
+      ],
+      "matchedWritten": "吊る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-8b7b9f99093a8708",
+    "written": "定休日",
+    "kana": "ていきゅうび",
+    "meanings": [
+      "固定休息日",
+      "固定停业日"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1435540"
+      ],
+      "matchedWritten": "定休日",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9fa6f6ff6a14a84f",
+    "written": "手数",
+    "kana": "てすう",
+    "meanings": [
+      "麻烦"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1327970"
+      ],
+      "matchedWritten": "手数",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b3876248b2cd3d44",
+    "written": "手拭い",
+    "kana": "てぬぐい",
+    "meanings": [
+      "手帕"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1598400"
+      ],
+      "matchedWritten": "手拭い",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ea176941fed38c4e",
+    "written": "ディスカッション",
+    "kana": "ディスカッション",
+    "meanings": [
+      "讨论"
+    ],
+    "pos": "名词·する动词·自动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1081710"
+      ],
+      "matchedWritten": "ディスカッション",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d8931aacedcd2c4a",
+    "written": "投書",
+    "kana": "とうしょ",
+    "meanings": [
+      "信件",
+      "读者来信"
+    ],
+    "pos": "名词·する动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1447270"
+      ],
+      "matchedWritten": "投書",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-03e2ae0db82752b1",
+    "written": "溶く",
+    "kana": "とく",
+    "meanings": [
+      "混合（例如将水与面粉混合）",
+      "溶解（如将盐、颜料等溶解于水中）",
+      "掺入"
+    ],
+    "pos": "五段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1546050"
+      ],
+      "matchedWritten": "溶く",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-19bd570aa96a669f",
+    "written": "特殊",
+    "kana": "とくしゅ",
+    "meanings": [
+      "特殊",
+      "特别",
+      "独特",
+      "独一无二"
+    ],
+    "pos": "な形容词·の形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1454970"
+      ],
+      "matchedWritten": "特殊",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-481ea3aad67582f7",
+    "written": "床の間",
+    "kana": "とこのま",
+    "meanings": [
+      "床间"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1349400"
+      ],
+      "matchedWritten": "床の間",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-253647d215864168",
+    "written": "閉じる",
+    "kana": "とじる",
+    "meanings": [
+      "关闭（如书本、眼睛、会议等）",
+      "关上"
+    ],
+    "pos": "一段动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1508550"
+      ],
+      "matchedWritten": "閉じる",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9da0163449fb06af",
+    "written": "都道府県",
+    "kana": "とどうふけん",
+    "meanings": [
+      "（日本的）都道府县",
+      "日本最大的行政区划：东京都、大阪府、京都府、北海道及其余各都道府县"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1445030"
+      ],
+      "matchedWritten": "都道府県",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-e23509580f5406ea",
+    "written": "伴う",
+    "kana": "ともなう",
+    "meanings": [
+      "伴随"
+    ],
+    "pos": "五段动词·自动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1478370"
+      ],
+      "matchedWritten": "伴う",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-72910f8c83af4885",
+    "written": "トラベル",
+    "kana": "トラベル",
+    "meanings": [
+      "旅行"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1086000"
+      ],
+      "matchedWritten": "トラベル",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-6a1330db53d5b9b2",
+    "written": "同時",
+    "kana": "どうじ",
+    "meanings": [
+      "同时"
+    ],
+    "pos": "名词·连体词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1452500"
+      ],
+      "matchedWritten": "同時",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bf8f147e3f97fbfa",
+    "written": "丼",
+    "kana": "どんぶり",
+    "meanings": [
+      "瓷碗"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1562970"
+      ],
+      "matchedWritten": "丼",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-709a72fba58715f2",
+    "written": "中指",
+    "kana": "なかゆび",
+    "meanings": [
+      "中指",
+      "长指",
+      "第二指",
+      "高指"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1581690"
+      ],
+      "matchedWritten": "中指",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-705081d15debd119",
+    "written": "慰める",
+    "kana": "なぐさめる",
+    "meanings": [
+      "安慰",
+      "抚慰",
+      "逗乐"
+    ],
+    "pos": "一段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1156890"
+      ],
+      "matchedWritten": "慰める",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-6be164d10b0f9152",
+    "written": "無し",
+    "kana": "なし",
+    "meanings": [
+      "没有"
+    ],
+    "pos": "名词·后缀·古语形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1529560"
+      ],
+      "matchedWritten": "無し",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-4755e44be172bea1",
+    "written": "滑らか",
+    "kana": "なめらか",
+    "meanings": [
+      "光滑的（指表面）",
+      "玻璃般的",
+      "天鹅绒般的",
+      "柔软的"
+    ],
+    "pos": "な形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1208560"
+      ],
+      "matchedWritten": "滑らか",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-aa16d1b0643f0df3",
+    "written": "粘る",
+    "kana": "ねばる",
+    "meanings": [
+      "粘的",
+      "有粘性的"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1469700"
+      ],
+      "matchedWritten": "粘る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-dd4396aa345009d0",
+    "written": "寝巻",
+    "kana": "ねまき",
+    "meanings": [
+      "睡衣",
+      "睡裙"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1360040"
+      ],
+      "matchedWritten": "寝巻",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-2b4d4c29162c129f",
+    "written": "農村",
+    "kana": "のうそん",
+    "meanings": [
+      "农业社区",
+      "农村"
+    ],
+    "pos": "名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1470730"
+      ],
+      "matchedWritten": "農村",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-761789d3b61aa83b",
+    "written": "鋸",
+    "kana": "のこぎり",
+    "meanings": [
+      "锯"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1232930"
+      ],
+      "matchedWritten": "鋸",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-190c82422a587236",
+    "written": "乗り越える",
+    "kana": "のりこえる",
+    "meanings": [
+      "翻越",
+      "越过",
+      "翻越（山）"
+    ],
+    "pos": "一段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1354770"
+      ],
+      "matchedWritten": "乗り越える",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-54f7aa8bf1e185b9",
+    "written": "乗り越し",
+    "kana": "のりこし",
+    "meanings": [
+      "坐过站"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1600480"
+      ],
+      "matchedWritten": "乗り越し",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-761d41ed5c41a88c",
+    "written": "拝啓",
+    "kana": "はいけい",
+    "meanings": [
+      "尊敬的某某：",
+      "尊敬的先生：",
+      "尊敬的女士：",
+      "敬启者："
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1472260"
+      ],
+      "matchedWritten": "拝啓",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-6a961dc8e2965e70",
+    "written": "博士",
+    "kana": "はかせ",
+    "meanings": [
+      "专家",
+      "学者"
+    ],
+    "pos": "名词·后缀",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1474620"
+      ],
+      "matchedWritten": "博士",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-74e278193dbd1da3",
+    "written": "吐く",
+    "kana": "はく",
+    "meanings": [
+      "呕吐"
+    ],
+    "pos": "五段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2646460"
+      ],
+      "matchedWritten": "吐く",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-458f072e48a5509e",
+    "written": "梯子",
+    "kana": "はしご",
+    "meanings": [
+      "梯子"
+    ],
+    "pos": "名词·する动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1436480"
+      ],
+      "matchedWritten": "梯子",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-77bc534e3e62bf72",
+    "written": "発信",
+    "kana": "はっしん",
+    "meanings": [
+      "发出",
+      "提交"
+    ],
+    "pos": "名词·する动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1477560"
+      ],
+      "matchedWritten": "発信",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0a9f9497374ef285",
+    "written": "幅",
+    "kana": "はば",
+    "meanings": [
+      "宽度",
+      "广度"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1500880"
+      ],
+      "matchedWritten": "幅",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-aa388c3c944562da",
+    "written": "張り切る",
+    "kana": "はりきる",
+    "meanings": [
+      "精神振奋",
+      "精力充沛",
+      "热情高涨",
+      "兴致勃勃",
+      "绷到极限"
+    ],
+    "pos": "五段动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1427870"
+      ],
+      "matchedWritten": "張り切る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-4e1295d159e095a9",
+    "written": "半径",
+    "kana": "はんけい",
+    "meanings": [
+      "半径"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1479230"
+      ],
+      "matchedWritten": "半径",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-13cc352bc2d43a6e",
+    "written": "判子",
+    "kana": "はんこ",
+    "meanings": [
+      "印章（代替签名使用）",
+      "印章"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1478550"
+      ],
+      "matchedWritten": "判子",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0dc215e472e79fcf",
+    "written": "ばい菌",
+    "kana": "ばいきん",
+    "meanings": [
+      "细菌"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1575400"
+      ],
+      "matchedWritten": "ばい菌",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9faaa4a842fba1cc",
+    "written": "バス",
+    "kana": "バス",
+    "meanings": [
+      "总线"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1098390"
+      ],
+      "matchedWritten": "バス",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-210d9e4cbf3e6568",
+    "written": "パラリンピック",
+    "kana": "パラリンピック",
+    "meanings": [
+      "残奥会"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1102710"
+      ],
+      "matchedWritten": "パラリンピック",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9e6239c89c01078c",
+    "written": "パワーポイント",
+    "kana": "パワーポイント",
+    "meanings": [],
+    "pos": "",
+    "lexicalSource": null
+  },
+  {
+    "id": "cjt-163a12b0d27dafe8",
+    "written": "必死に",
+    "kana": "ひっしに",
+    "meanings": [],
+    "pos": "",
+    "lexicalSource": null
+  },
+  {
+    "id": "cjt-8836a9ca8bfd9b74",
+    "written": "必然",
+    "kana": "ひつぜん",
+    "meanings": [
+      "不可避免的",
+      "必要的",
+      "必然的",
+      "确定的"
+    ],
+    "pos": "の形容词·な形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1487570"
+      ],
+      "matchedWritten": "必然",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-6f5b54bd49546585",
+    "written": "一通り",
+    "kana": "ひととおり",
+    "meanings": [
+      "大体上",
+      "主要地",
+      "大致地（浏览、说明等）",
+      "粗略地",
+      "大致上"
+    ],
+    "pos": "名词·の形容词·副词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1164910"
+      ],
+      "matchedWritten": "一通り",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-cf83104fa3aba096",
+    "written": "響く",
+    "kana": "ひびく",
+    "meanings": [
+      "回响",
+      "远传"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1238610"
+      ],
+      "matchedWritten": "響く",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d3d8185eacc54630",
+    "written": "平仮名",
+    "kana": "ひらがな",
+    "meanings": [
+      "平假名"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1507090"
+      ],
+      "matchedWritten": "平仮名",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-92d2b207724b4c50",
+    "written": "昼休み",
+    "kana": "ひるやすみ",
+    "meanings": [
+      "午休",
+      "午间休息",
+      "午间休整"
+    ],
+    "pos": "名词·副词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1426290"
+      ],
+      "matchedWritten": "昼休み",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bd9b1eb5c8ddc98e",
+    "written": "びっくり",
+    "kana": "びっくり",
+    "meanings": [
+      "吃惊",
+      "惊讶",
+      "害怕",
+      "惊愕",
+      "受惊",
+      "跳起来"
+    ],
+    "pos": "する动词·自动词·副词·连体词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1226360"
+      ],
+      "matchedWritten": "びっくり",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d73bdc8aa4c97041",
+    "written": "複数",
+    "kana": "ふくすう",
+    "meanings": [
+      "复数",
+      "多个"
+    ],
+    "pos": "の形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1501400"
+      ],
+      "matchedWritten": "複数",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-5c325d47883b7ce4",
+    "written": "襖",
+    "kana": "ふすま",
+    "meanings": [
+      "襖"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1181720"
+      ],
+      "matchedWritten": "襖",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-141cf685a75af97c",
+    "written": "振り仮名",
+    "kana": "ふりがな",
+    "meanings": [
+      "振假名"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1361150"
+      ],
+      "matchedWritten": "振り仮名",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-f3f47b559833e676",
+    "written": "フリー",
+    "kana": "フリー",
+    "meanings": [
+      "自由的"
+    ],
+    "pos": "な形容词·名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1111640"
+      ],
+      "matchedWritten": "フリー",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ff15cd7d1c47109d",
+    "written": "付録",
+    "kana": "ふろく",
+    "meanings": [
+      "附录",
+      "增刊",
+      "附件",
+      "（报纸或杂志的）特刊"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1603100"
+      ],
+      "matchedWritten": "付録",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-bfafdf6809137321",
+    "written": "無沙汰",
+    "kana": "ぶさた",
+    "meanings": [
+      "许久不写信或联系",
+      "疏于写信（打电话、拜访等）",
+      "未能写信（打电话、拜访等）",
+      "长期沉默"
+    ],
+    "pos": "名词·する动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1672130"
+      ],
+      "matchedWritten": "無沙汰",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-782b029ca16ede7d",
+    "written": "部首",
+    "kana": "ぶしゅ",
+    "meanings": [
+      "部首"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1499400"
+      ],
+      "matchedWritten": "部首",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-f7ad3628a970a13e",
+    "written": "豚",
+    "kana": "ぶた",
+    "meanings": [
+      "猪（家猪）"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1457390"
+      ],
+      "matchedWritten": "豚",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9608bfbb75a5f310",
+    "written": "ぶら下げる",
+    "kana": "ぶらさげる",
+    "meanings": [
+      "悬挂",
+      "悬吊",
+      "悬垂",
+      "摇摆",
+      "携带"
+    ],
+    "pos": "一段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1011250"
+      ],
+      "matchedWritten": "ぶら下げる",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-916a2482d48e0b16",
+    "written": "プロ",
+    "kana": "プロ",
+    "meanings": [
+      "专业；职业"
+    ],
+    "pos": "名词·の形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1117030"
+      ],
+      "matchedWritten": "プロ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ce1e928f327bdd09",
+    "written": "へこへこ",
+    "kana": "へこへこ",
+    "meanings": [
+      "柔软地"
+    ],
+    "pos": "副词·する动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2454600"
+      ],
+      "matchedWritten": "ヘコヘコ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-e22ec2a8ec75175b",
+    "written": "凹む",
+    "kana": "へこむ",
+    "meanings": [
+      "凹陷",
+      "凹进",
+      "屈服",
+      "让步",
+      "下沉",
+      "塌陷"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1179200"
+      ],
+      "matchedWritten": "凹む",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-e770e31aafc2e2ff",
+    "written": "臍",
+    "kana": "へそ",
+    "meanings": [
+      "肚脐"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1571170"
+      ],
+      "matchedWritten": "臍",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-01d4e10be223402d",
+    "written": "経る",
+    "kana": "へる",
+    "meanings": [
+      "经过",
+      "流逝",
+      "过去"
+    ],
+    "pos": "一段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1251110"
+      ],
+      "matchedWritten": "経る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-c4b2debd40b05902",
+    "written": "堀",
+    "kana": "ほり",
+    "meanings": [
+      "护城河",
+      "壕沟"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1522060"
+      ],
+      "matchedWritten": "堀",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-096e83002b0d5f7c",
+    "written": "翻訳",
+    "kana": "ほんやく",
+    "meanings": [
+      "翻译"
+    ],
+    "pos": "名词·する动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1523400"
+      ],
+      "matchedWritten": "翻訳",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9e3c6ceb329b03ec",
+    "written": "ホームステー",
+    "kana": "ホームステー",
+    "meanings": [],
+    "pos": "",
+    "lexicalSource": null
+  },
+  {
+    "id": "cjt-1cec321ba4156017",
+    "written": "防災",
+    "kana": "ぼうさい",
+    "meanings": [
+      "防灾",
+      "自然灾害的损害预防",
+      "灾害防护"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1520360"
+      ],
+      "matchedWritten": "防災",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0e159e469bd78a1a",
+    "written": "防犯",
+    "kana": "ぼうはん",
+    "meanings": [
+      "犯罪预防"
+    ],
+    "pos": "名词·の形容词·前缀",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1520570"
+      ],
+      "matchedWritten": "防犯",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-94cbaa8afc081921",
+    "written": "ボディーシャンプー",
+    "kana": "ボディーシャンプー",
+    "meanings": [
+      "沐浴露",
+      "液体身体皂"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1124000"
+      ],
+      "matchedWritten": "ボディーシャンプー",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d08629f0ad110b8b",
+    "written": "ぼんやり",
+    "kana": "ぼんやり",
+    "meanings": [
+      "模糊地",
+      "微弱地",
+      "不清晰地",
+      "含糊地"
+    ],
+    "pos": "副词·する动词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1011920"
+      ],
+      "matchedWritten": "ぼんやり",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-35004127bb664ada",
+    "written": "松",
+    "kana": "まつ",
+    "meanings": [
+      "松树（松属植物）"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1349860"
+      ],
+      "matchedWritten": "松",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-dccbea30befa1fe1",
+    "written": "瞼",
+    "kana": "まぶた",
+    "meanings": [
+      "眼睑"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1569920"
+      ],
+      "matchedWritten": "瞼",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-b1630b8a42980092",
+    "written": "マルチメディア",
+    "kana": "マルチメディア",
+    "meanings": [
+      "多媒体"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1129870"
+      ],
+      "matchedWritten": "マルチメディア",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-21f6eed81dee708a",
+    "written": "身",
+    "kana": "み",
+    "meanings": [
+      "身体",
+      "本人"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1365520"
+      ],
+      "matchedWritten": "身",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-5c95d9dec192aab9",
+    "written": "見出し",
+    "kana": "みだし",
+    "meanings": [
+      "标题",
+      "说明文字"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1259710"
+      ],
+      "matchedWritten": "見出し",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-d74a8d39bd4a8ab2",
+    "written": "蒸す",
+    "kana": "むす",
+    "meanings": [
+      "蒸（食物、毛巾等）"
+    ],
+    "pos": "五段动词·他动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1356900"
+      ],
+      "matchedWritten": "蒸す",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-37305112211e4245",
+    "written": "メニュー",
+    "kana": "メニュー",
+    "meanings": [
+      "菜单"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1133790"
+      ],
+      "matchedWritten": "メニュー",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0084aaee555822f5",
+    "written": "目安",
+    "kana": "めやす",
+    "meanings": [
+      "标准",
+      "基准",
+      "尺度",
+      "参考",
+      "目标"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1535280"
+      ],
+      "matchedWritten": "目安",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-ad706dfa62200c49",
+    "written": "目次",
+    "kana": "もくじ",
+    "meanings": [
+      "目录"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1535460"
+      ],
+      "matchedWritten": "目次",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-42b02f7d6308e691",
+    "written": "モノレール",
+    "kana": "モノレール",
+    "meanings": [
+      "单轨铁路"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1135680"
+      ],
+      "matchedWritten": "モノレール",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-a93c9317deb71d02",
+    "written": "紅葉",
+    "kana": "もみじ",
+    "meanings": [
+      "枫树"
+    ],
+    "pos": "名词·する动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2857870"
+      ],
+      "matchedWritten": "紅葉",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0c9bfe49627da6f3",
+    "written": "盛る",
+    "kana": "もる",
+    "meanings": [
+      "盛装（用碗、盘等盛出）",
+      "分菜",
+      "盛菜",
+      "盛满（碗等）"
+    ],
+    "pos": "五段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1379740"
+      ],
+      "matchedWritten": "盛る",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9b1729c5a59452cc",
+    "written": "宿",
+    "kana": "やど",
+    "meanings": [
+      "住宿",
+      "旅店",
+      "旅馆"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1337190"
+      ],
+      "matchedWritten": "宿",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-46eeeb2b7962eda9",
+    "written": "友好",
+    "kana": "ゆうこう",
+    "meanings": [
+      "友谊"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1540080"
+      ],
+      "matchedWritten": "友好",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-6351cc7c699a83a8",
+    "written": "夕食",
+    "kana": "ゆうしょく",
+    "meanings": [
+      "晚餐"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1542730"
+      ],
+      "matchedWritten": "夕食",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-3c6d632a47acccc1",
+    "written": "有能",
+    "kana": "ゆうのう",
+    "meanings": [
+      "有能力的",
+      "能干",
+      "胜任的",
+      "有才华的",
+      "高效的"
+    ],
+    "pos": "な形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1541570"
+      ],
+      "matchedWritten": "有能",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-2407824266236aa1",
+    "written": "緩む",
+    "kana": "ゆるむ",
+    "meanings": [
+      "变得松动",
+      "松弛（如绳索）"
+    ],
+    "pos": "五段动词·自动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1214430"
+      ],
+      "matchedWritten": "緩む",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-646ab9279ff94ac8",
+    "written": "よいしょ",
+    "kana": "よいしょ",
+    "meanings": [
+      "嘿！",
+      "哟嗬！",
+      "嗨！"
+    ],
+    "pos": "感叹词·名词·する动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2055540"
+      ],
+      "matchedWritten": "よいしょ",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-825f074759ac0eb2",
+    "written": "曜日",
+    "kana": "ようび",
+    "meanings": [
+      "星期"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1545770"
+      ],
+      "matchedWritten": "曜日",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-200bc8ec2f498a91",
+    "written": "養分",
+    "kana": "ようぶん",
+    "meanings": [
+      "养分",
+      "营养"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1662130"
+      ],
+      "matchedWritten": "養分",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-5abc2d02233ba8d8",
+    "written": "横書き",
+    "kana": "よこがき",
+    "meanings": [
+      "横写"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1180850"
+      ],
+      "matchedWritten": "横書き",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-f0631f615fc1cc1e",
+    "written": "四つ角",
+    "kana": "よつかど",
+    "meanings": [
+      "四个角"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1307060"
+      ],
+      "matchedWritten": "四つ角",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-3a88354270a0d697",
+    "written": "零",
+    "kana": "れい",
+    "meanings": [
+      "零"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1557630"
+      ],
+      "matchedWritten": "零",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-93cae81ef67a4e2a",
+    "written": "ロマンチック",
+    "kana": "ロマンチック",
+    "meanings": [
+      "浪漫的"
+    ],
+    "pos": "な形容词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1148010"
+      ],
+      "matchedWritten": "ロマンチック",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-4ba31739a19daf08",
+    "written": "ローマ字",
+    "kana": "ローマじ",
+    "meanings": [
+      "拉丁字母",
+      "罗马字母"
+    ],
+    "pos": "名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1146810"
+      ],
+      "matchedWritten": "ローマ字",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-9e25b39b36e3f431",
+    "written": "忘れる",
+    "kana": "わすれる",
+    "meanings": [
+      "忘记",
+      "遗忘",
+      "健忘",
+      "忘记（物品）"
+    ],
+    "pos": "一段动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1519210"
+      ],
+      "matchedWritten": "忘れる",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-0988c021d5ed2324",
+    "written": "私",
+    "kana": "わたくし",
+    "meanings": [
+      "我"
+    ],
+    "pos": "代词·の形容词·名词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "2842390"
+      ],
+      "matchedWritten": "私",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "cjt-01573906376cfa29",
+    "written": "割り算",
+    "kana": "わりざん",
+    "meanings": [
+      "除法"
+    ],
+    "pos": "名词·する动词·他动词",
+    "lexicalSource": {
+      "dictionary": "Jitendex 日中辞典（社区中文版）",
+      "version": "v2026.08.11-zh.4",
+      "url": "https://github.com/greyindex/jitendex-yomitan-zh/releases/tag/v2026.08.11-zh.4",
+      "entryIds": [
+        "1606880"
+      ],
+      "matchedWritten": "割り算",
+      "license": "CC-BY-SA-4.0"
+    }
+  }
+]

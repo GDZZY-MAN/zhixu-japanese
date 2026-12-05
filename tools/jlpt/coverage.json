@@ -1,0 +1,5989 @@
+{
+  "commit": "b062d4e38c4bdd0950ae1d4ec55f04b176182e03",
+  "total": 7104,
+  "counts": {
+    "n5": 670,
+    "n4": 634,
+    "n3": 1695,
+    "n2": 1693,
+    "n1": 2800
+  },
+  "referenceEntries": 7849,
+  "omitted": 745,
+  "note": "收录已具备中文释义、双语例句和明确 JMdict/读音匹配的学习词条；社区推定分级，非官方固定考纲。",
+  "omittedEntries": [
+    {
+      "written": "五",
+      "kana": "ご",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "コップ",
+      "kana": "コップ",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "これ",
+      "kana": "これ",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "それ",
+      "kana": "それ",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "だんだん",
+      "kana": "だんだん",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ボタン",
+      "kana": "ボタン",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "マッチ",
+      "kana": "マッチ",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ラジカセ",
+      "kana": "ラジカセ",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ラジオカセット",
+      "kana": "ラジオカセット",
+      "levels": [
+        "n5"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "けれども",
+      "kana": "けれども",
+      "levels": [
+        "n4"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "こと",
+      "kana": "こと",
+      "levels": [
+        "n4"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "二階建て",
+      "kana": "にかいだて",
+      "levels": [
+        "n4"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "もし",
+      "kana": "もし",
+      "levels": [
+        "n4"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "いただきます",
+      "kana": "いただきます",
+      "levels": [
+        "n3",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "上",
+      "kana": "うわ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "柄",
+      "kana": "え",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "上",
+      "kana": "かみ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "球",
+      "kana": "きゅう",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "管",
+      "kana": "くだ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "具体",
+      "kana": "ぐたい",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "昨",
+      "kana": "さく",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "しばしば",
+      "kana": "しばしば",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仕舞い",
+      "kana": "しまい",
+      "levels": [
+        "n3",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "下",
+      "kana": "しも",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "数",
+      "kana": "すう",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "背",
+      "kana": "せい",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "正",
+      "kana": "せい",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "疲れ",
+      "kana": "つかれ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ド",
+      "kana": "ド",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "直",
+      "kana": "なお",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "バン",
+      "kana": "バン",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "不",
+      "kana": "ふ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "不",
+      "kana": "ぶ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "申し訳",
+      "kana": "もうしわけ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "やや",
+      "kana": "やや",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "夕べ",
+      "kana": "ゆうべ",
+      "levels": [
+        "n3"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "佚",
+      "kana": "いつ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一斉",
+      "kana": "いっせい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "いってまいります",
+      "kana": "いってまいります",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "緯度",
+      "kana": "いど",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "インキ",
+      "kana": "インキ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ウーマン",
+      "kana": "ウーマン",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ウエートレス",
+      "kana": "ウエートレス",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "討つ",
+      "kana": "うつ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "売り切れ",
+      "kana": "うりきれ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "英和",
+      "kana": "えいわ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ええと",
+      "kana": "ええと",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "円周",
+      "kana": "えんしゅう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "応ずる",
+      "kana": "おうずる",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "応接",
+      "kana": "おうせつ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "オーバーコート",
+      "kana": "オーバーコート",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "おかけください",
+      "kana": "おかけください",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "元気でね",
+      "kana": "げんきでね",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "おじゃまします",
+      "kana": "おじゃまします",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "御手洗",
+      "kana": "みたらし",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "おまちどおさま",
+      "kana": "おまちどおさま",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "思いっ切り",
+      "kana": "おもいっきり",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "概論",
+      "kana": "がいろん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "火口",
+      "kana": "かこう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "下降",
+      "kana": "かこう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "加速度",
+      "kana": "かそくど",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "加熱",
+      "kana": "かねつ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "釜",
+      "kana": "かま",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "歌謡",
+      "kana": "かよう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "寒帯",
+      "kana": "かんたい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "漢和",
+      "kana": "かんわ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "斬る",
+      "kana": "きる",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "酌む",
+      "kana": "くむ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "くるむ",
+      "kana": "くるむ",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "形容動詞",
+      "kana": "けいようどうし",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "煙い",
+      "kana": "けむい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "原産",
+      "kana": "げんさん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "現に",
+      "kana": "げんに",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "工員",
+      "kana": "こういん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "耕地",
+      "kana": "こうち",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "合理",
+      "kana": "ごうり",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "五十音",
+      "kana": "ごじゅうおん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "個体",
+      "kana": "こたい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ごちそうさま",
+      "kana": "ごちそうさま",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ごめんください",
+      "kana": "ごめんください",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "こんばんは",
+      "kana": "こんばんは",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "さきおととい",
+      "kana": "さきおととい",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "差し引き",
+      "kana": "さしひき",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "注す",
+      "kana": "さす",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "山林",
+      "kana": "さんりん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "しあさって",
+      "kana": "しあさって",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "私鉄",
+      "kana": "してつ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "地盤",
+      "kana": "じばん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "写生",
+      "kana": "しゃせい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "住居",
+      "kana": "じゅうきょ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "集金",
+      "kana": "しゅうきん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "習字",
+      "kana": "しゅうじ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "針路",
+      "kana": "しんろ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ずうっと",
+      "kana": "ずうっと",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "涼む",
+      "kana": "すずむ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "整数",
+      "kana": "せいすう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "専制",
+      "kana": "せんせい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "先々月",
+      "kana": "せんせんげつ",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "先々週",
+      "kana": "せんせんしゅう",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "造船",
+      "kana": "ぞうせん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "速力",
+      "kana": "そくりょく",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "存ずる",
+      "kana": "ぞんずる",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ダイヤグラム",
+      "kana": "ダイヤグラム",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "田植え",
+      "kana": "たうえ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "楕円",
+      "kana": "だえん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "単数",
+      "kana": "たんすう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "短編",
+      "kana": "たんぺん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "地下水",
+      "kana": "ちかすい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "長短",
+      "kana": "ちょうたん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "貯蔵",
+      "kana": "ちょぞう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "出来上がり",
+      "kana": "できあがり",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "同格",
+      "kana": "どうかく",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "何々",
+      "kana": "なになに",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "濃度",
+      "kana": "のうど",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "斜",
+      "kana": "はす",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ｘ",
+      "kana": "バツ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "放れる",
+      "kana": "はなれる",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ビルディング",
+      "kana": "ビルディング",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "符号",
+      "kana": "ふごう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "文芸",
+      "kana": "ぶんげい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "分数",
+      "kana": "ぶんすう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "並行",
+      "kana": "へいこう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ペンチ",
+      "kana": "ペンチ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "牧畜",
+      "kana": "ぼくちく",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "枚数",
+      "kana": "まいすう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蒔く",
+      "kana": "まく",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "まごまご",
+      "kana": "まごまご",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "三日月",
+      "kana": "みかづき",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "店屋",
+      "kana": "みせや",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "民謡",
+      "kana": "みんよう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "問答",
+      "kana": "もんどう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "夜行",
+      "kana": "やこう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "洋品店",
+      "kana": "ようひんてん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "領事",
+      "kana": "りょうじ",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "領収",
+      "kana": "りょうしゅう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "列島",
+      "kana": "れっとう",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "論ずる",
+      "kana": "ろんずる",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "和英",
+      "kana": "わえい",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "わりあいに",
+      "kana": "わりあいに",
+      "levels": [
+        "n2",
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "割と",
+      "kana": "わりと",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "碗",
+      "kana": "わん",
+      "levels": [
+        "n2"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "相",
+      "kana": "あい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "相対",
+      "kana": "あいたい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "亜科",
+      "kana": "あか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "空間",
+      "kana": "あきま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "悪日",
+      "kana": "あくび",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "明くる",
+      "kana": "あくる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "麻",
+      "kana": "あさ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "浅ましい",
+      "kana": "あさましい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "字",
+      "kana": "あざ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "東",
+      "kana": "あずま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "悪口",
+      "kana": "あっこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "当て字",
+      "kana": "あてじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "跡継ぎ",
+      "kana": "あとつぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "天津",
+      "kana": "あまつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "天地",
+      "kana": "あめつち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "霰",
+      "kana": "あられ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "依",
+      "kana": "い",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "伊",
+      "kana": "い",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "雷",
+      "kana": "いかずち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "怒る",
+      "kana": "いかる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "域外",
+      "kana": "いきがい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "行き違い",
+      "kana": "いきちがい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "異見",
+      "kana": "いけん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一定",
+      "kana": "いちじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一別",
+      "kana": "いちべつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一様",
+      "kana": "いちよう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一律",
+      "kana": "いちりつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一気",
+      "kana": "いっき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一挙に",
+      "kana": "いっきょに",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一心",
+      "kana": "いっしん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "いっそ",
+      "kana": "いっそ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一帯",
+      "kana": "いったい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "一敗",
+      "kana": "いっぱい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "暇",
+      "kana": "いとま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "異動",
+      "kana": "いどう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "古",
+      "kana": "いにしえ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "嫌に",
+      "kana": "いやに",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "威力",
+      "kana": "いりょく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "入る",
+      "kana": "いる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "印",
+      "kana": "いん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "隠居",
+      "kana": "いんきょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "上下",
+      "kana": "うえした",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "潮",
+      "kana": "うしお",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "渦",
+      "kana": "うず",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "打ち消し",
+      "kana": "うちけし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "埋め込む",
+      "kana": "うめこむ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "梅干",
+      "kana": "うめぼし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "末",
+      "kana": "うら",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "潤う",
+      "kana": "うるおう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "運送",
+      "kana": "うんそう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "云々",
+      "kana": "うんぬん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "運用",
+      "kana": "うんよう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "会",
+      "kana": "え",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "重",
+      "kana": "え",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "鱝",
+      "kana": "えい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "英字",
+      "kana": "えいじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "役",
+      "kana": "えき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "閲覧",
+      "kana": "えつらん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "塩",
+      "kana": "えん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "艶",
+      "kana": "えん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "縁側",
+      "kana": "えんがわ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "婉曲",
+      "kana": "えんきょく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "演ずる",
+      "kana": "えんずる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "縁談",
+      "kana": "えんだん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "於",
+      "kana": "お",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "於いて",
+      "kana": "おいて",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "おおい",
+      "kana": "おおい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "大事",
+      "kana": "おおごと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "遅らす",
+      "kana": "おくらす",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "長",
+      "kana": "おさ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "おっかない",
+      "kana": "おっかない",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "弟",
+      "kana": "おと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "女子",
+      "kana": "おなご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "面",
+      "kana": "おも",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "重なる",
+      "kana": "おもなる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "重んずる",
+      "kana": "おもんずる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "折り返す",
+      "kana": "おりかえす",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仮",
+      "kana": "か",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "科",
+      "kana": "か",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "改悪",
+      "kana": "かいあく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "改修",
+      "kana": "かいしゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "回送",
+      "kana": "かいそう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "改定",
+      "kana": "かいてい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "省みる",
+      "kana": "かえりみる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "課外",
+      "kana": "かがい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "佳句",
+      "kana": "かく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "隔週",
+      "kana": "かくしゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "革新",
+      "kana": "かくしん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "駆け足",
+      "kana": "かけあし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "駆けっこ",
+      "kana": "かけっこ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "翔る",
+      "kana": "かける",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "化合",
+      "kana": "かごう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "華奢",
+      "kana": "かしゃ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "火傷",
+      "kana": "かしょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "箇条書き",
+      "kana": "かじょうがき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "化繊",
+      "kana": "かせん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "過疎",
+      "kana": "かそ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "過多",
+      "kana": "かた",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "敵",
+      "kana": "かたき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "画期",
+      "kana": "かっき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "割",
+      "kana": "かつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "門",
+      "kana": "かど",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "鉄棒",
+      "kana": "かなぼう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "金庫",
+      "kana": "かねぐら",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "予言",
+      "kana": "かねごと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "兼ねて",
+      "kana": "かねて",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "下番",
+      "kana": "かばん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "華美",
+      "kana": "かび",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "構え",
+      "kana": "かまえ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "加味",
+      "kana": "かみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "瓶",
+      "kana": "かめ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "下吏",
+      "kana": "かり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "乾",
+      "kana": "かん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "幹",
+      "kana": "かん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "簡易",
+      "kana": "かんい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "感慨",
+      "kana": "かんがい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "刊行",
+      "kana": "かんこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "漢語",
+      "kana": "かんご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "幹線",
+      "kana": "かんせん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "感度",
+      "kana": "かんど",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "幹部",
+      "kana": "かんぶ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "感無量",
+      "kana": "かんむりょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "慣用",
+      "kana": "かんよう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "観覧",
+      "kana": "かんらん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "慣例",
+      "kana": "かんれい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "還暦",
+      "kana": "かんれき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蓋",
+      "kana": "がい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "概説",
+      "kana": "がいせつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "学士",
+      "kana": "がくし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "雅致",
+      "kana": "がち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "月日",
+      "kana": "がっぴ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "眼科",
+      "kana": "がんか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "眼球",
+      "kana": "がんきゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "眼鏡",
+      "kana": "がんきょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "元年",
+      "kana": "がんねん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "生",
+      "kana": "き",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "規格",
+      "kana": "きかく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "季刊",
+      "kana": "きかん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "気兼ね",
+      "kana": "きがね",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "聞き取り",
+      "kana": "ききとり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "帰京",
+      "kana": "ききょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "来る",
+      "kana": "きたる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "きちっと",
+      "kana": "きちっと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "喫茶",
+      "kana": "きっさ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "起点",
+      "kana": "きてん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "甲",
+      "kana": "きのえ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "気風",
+      "kana": "きふう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "起伏",
+      "kana": "きふく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "決まり悪い",
+      "kana": "きまりわるい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "客観",
+      "kana": "きゃっかん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "休学",
+      "kana": "きゅうがく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "球根",
+      "kana": "きゅうこん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "旧知",
+      "kana": "きゅうち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "共学",
+      "kana": "きょうがく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "強行",
+      "kana": "きょうこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "共産",
+      "kana": "きょうさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "教習",
+      "kana": "きょうしゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "興じる",
+      "kana": "きょうじる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "共存",
+      "kana": "きょうそん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "共和",
+      "kana": "きょうわ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "局限",
+      "kana": "きょくげん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "清らか",
+      "kana": "きよらか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "煌びやか",
+      "kana": "きらびやか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "桐",
+      "kana": "きり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "切り替える",
+      "kana": "きりかえる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "際",
+      "kana": "きわ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "僅々",
+      "kana": "きんきん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "議事堂",
+      "kana": "ぎじどう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "漁村",
+      "kana": "ぎょそん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "区切り",
+      "kana": "くぎり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "潜る",
+      "kana": "くぐる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "種々",
+      "kana": "くさぐさ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "旧事",
+      "kana": "くじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "籤引",
+      "kana": "くじびき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "擽ぐったい",
+      "kana": "くすぐったい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "屈折",
+      "kana": "くっせつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蔵",
+      "kana": "くら",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "愚痴",
+      "kana": "ぐち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ぐらい",
+      "kana": "ぐらい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "軍服",
+      "kana": "ぐんぷく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "頃",
+      "kana": "けい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "傾",
+      "kana": "けい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "敬具",
+      "kana": "けいぐ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "軽減",
+      "kana": "けいげん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "警部",
+      "kana": "けいぶ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "汚れる",
+      "kana": "けがれる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "結束",
+      "kana": "けっそく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "傑",
+      "kana": "けつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "兼業",
+      "kana": "けんぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "懸賞",
+      "kana": "けんしょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "げっそり",
+      "kana": "げっそり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "原",
+      "kana": "げん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "元首",
+      "kana": "げんしゅ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "原点",
+      "kana": "げんてん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "減点",
+      "kana": "げんてん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "故",
+      "kana": "こ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "巨",
+      "kana": "きょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "溝",
+      "kana": "こう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "鉱業",
+      "kana": "こうぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "興業",
+      "kana": "こうぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "考古学",
+      "kana": "こうこがく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "降水",
+      "kana": "こうすい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "講読",
+      "kana": "こうどく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "公認",
+      "kana": "こうにん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "光熱費",
+      "kana": "こうねつひ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "公募",
+      "kana": "こうぼ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "国定",
+      "kana": "こくてい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "国有",
+      "kana": "こくゆう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "焦げ茶",
+      "kana": "こげちゃ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "心掛け",
+      "kana": "こころがけ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "凝らす",
+      "kana": "こごらす",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "凝る",
+      "kana": "こごる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "拗れる",
+      "kana": "こじれる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "梢",
+      "kana": "こずえ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "堪える",
+      "kana": "こたえる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "国交",
+      "kana": "こっこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "殊に",
+      "kana": "ことに",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "暦",
+      "kana": "こよみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "魂",
+      "kana": "こん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "御",
+      "kana": "ご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "濠",
+      "kana": "ごう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "業",
+      "kana": "ごう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "合議",
+      "kana": "ごうぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "強気",
+      "kana": "ごうぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "合成",
+      "kana": "ごうせい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "極楽",
+      "kana": "ごくらく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "毎",
+      "kana": "ごと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "碁盤",
+      "kana": "ごばん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "佐",
+      "kana": "さ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "採掘",
+      "kana": "さいくつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "竿",
+      "kana": "さお",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "杯",
+      "kana": "さかずき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "盛る",
+      "kana": "さかる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "錯誤",
+      "kana": "さくご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "作物",
+      "kana": "さくぶつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "些事",
+      "kana": "さじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "桟橋",
+      "kana": "さんきょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "産後",
+      "kana": "さんご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "参上",
+      "kana": "さんじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "産婦人科",
+      "kana": "さんふじんか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "財源",
+      "kana": "ざいげん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "座談会",
+      "kana": "ざだんかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "雑木",
+      "kana": "ざつぼく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "座標",
+      "kana": "ざひょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "秭",
+      "kana": "し",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "強いて",
+      "kana": "しいて",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "歯科",
+      "kana": "しか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "式場",
+      "kana": "しきじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "嗜好",
+      "kana": "しこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "下地",
+      "kana": "したじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "失調",
+      "kana": "しっちょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "質疑",
+      "kana": "しつぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仕付ける",
+      "kana": "しつける",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "萎びる",
+      "kana": "しなびる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "しなやか",
+      "kana": "しなやか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "屎尿",
+      "kana": "しにょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "私物",
+      "kana": "しぶつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "司法",
+      "kana": "しほう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "僕",
+      "kana": "しもべ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "謝絶",
+      "kana": "しゃぜつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "社宅",
+      "kana": "しゃたく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "洒落",
+      "kana": "しゃらく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "衆",
+      "kana": "しゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "修学",
+      "kana": "しゅうがく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "周期",
+      "kana": "しゅうき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "就業",
+      "kana": "しゅうぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "修行",
+      "kana": "しゅぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "祝賀",
+      "kana": "しゅくが",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "主導",
+      "kana": "しゅどう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "守備",
+      "kana": "しゅび",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "私有",
+      "kana": "しゆう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "象",
+      "kana": "しょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "傷",
+      "kana": "しょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "商",
+      "kana": "しょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "消去",
+      "kana": "しょうきょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "小児科",
+      "kana": "しょうにか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "職員",
+      "kana": "しょくいん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "庶務",
+      "kana": "しょむ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "代",
+      "kana": "しろ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "殿",
+      "kana": "しんがり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "新興",
+      "kana": "しんこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "心中",
+      "kana": "しんじゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "親善",
+      "kana": "しんぜん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "進呈",
+      "kana": "しんてい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "進度",
+      "kana": "しんど",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "信任",
+      "kana": "しんにん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "地方",
+      "kana": "じかた",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "自我",
+      "kana": "じが",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "磁器",
+      "kana": "じき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "自主",
+      "kana": "じしゅ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "持続",
+      "kana": "じぞく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "字体",
+      "kana": "じたい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "実費",
+      "kana": "じっぴ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "自転",
+      "kana": "じてん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "耳鼻科",
+      "kana": "じびか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "住",
+      "kana": "じゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "重複",
+      "kana": "じゅうふく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "準急",
+      "kana": "じゅんきゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "準じる",
+      "kana": "じゅんじる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "準ずる",
+      "kana": "じゅんずる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "助",
+      "kana": "じょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "情",
+      "kana": "じょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "畳",
+      "kana": "じょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "尉",
+      "kana": "じょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "状",
+      "kana": "じょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "城下",
+      "kana": "じょうか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "丈夫",
+      "kana": "じょうふ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "人",
+      "kana": "じん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "水気",
+      "kana": "すいき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "水洗",
+      "kana": "すいせん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "吹奏",
+      "kana": "すいそう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "水田",
+      "kana": "すいでん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "数詞",
+      "kana": "すうし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "据え付ける",
+      "kana": "すえつける",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "天皇",
+      "kana": "すめらぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "刷り",
+      "kana": "すり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "擦れ違い",
+      "kana": "すれちがい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "擦れる",
+      "kana": "すれる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ずらっと",
+      "kana": "ずらっと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ずれ",
+      "kana": "ずれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "正規",
+      "kana": "せいき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "生計",
+      "kana": "せいけい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "清純",
+      "kana": "せいじゅん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "清濁",
+      "kana": "せいだく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "静的",
+      "kana": "せいてき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "姓名",
+      "kana": "せいめい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "伜",
+      "kana": "せがれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "世辞",
+      "kana": "せじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "世帯",
+      "kana": "せたい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "切開",
+      "kana": "せっかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "折衷",
+      "kana": "せっちゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "切ない",
+      "kana": "せつない",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仙",
+      "kana": "せん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "宣教",
+      "kana": "せんきょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "戦災",
+      "kana": "せんさい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "専修",
+      "kana": "せんしゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "先代",
+      "kana": "せんだい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "先着",
+      "kana": "せんちゃく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "膳",
+      "kana": "ぜん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "外方",
+      "kana": "そっぽ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "園",
+      "kana": "その",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "反り",
+      "kana": "そり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蔵相",
+      "kana": "ぞうしょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "他意",
+      "kana": "たい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "退化",
+      "kana": "たいか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "対して",
+      "kana": "たいして",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "対面",
+      "kana": "たいめん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "館",
+      "kana": "たち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "立方",
+      "kana": "たちかた",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "絶つ",
+      "kana": "たつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "奉る",
+      "kana": "たてまつる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "溜まり",
+      "kana": "たまり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "例",
+      "kana": "ためし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "弛み",
+      "kana": "たるみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "弛む",
+      "kana": "たるむ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "たれ",
+      "kana": "たれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "歎",
+      "kana": "たん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "反",
+      "kana": "たん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "短歌",
+      "kana": "たんか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "担架",
+      "kana": "たんか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "短大",
+      "kana": "たんだい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "短波",
+      "kana": "たんぱ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蛋白質",
+      "kana": "たんぱくしつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "大便",
+      "kana": "だいべん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "妥結",
+      "kana": "だけつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "壇",
+      "kana": "だん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "断面",
+      "kana": "だんめん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "弾力",
+      "kana": "だんりょく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "治安",
+      "kana": "ちあん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "違える",
+      "kana": "ちがえる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "契る",
+      "kana": "ちぎる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "畜産",
+      "kana": "ちくさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蓄積",
+      "kana": "ちくせき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "縮まる",
+      "kana": "ちぢまる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "着色",
+      "kana": "ちゃくしょく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "着目",
+      "kana": "ちゃくもく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "茶の間",
+      "kana": "ちゃのま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "茶の湯",
+      "kana": "ちゃのゆ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "中指",
+      "kana": "ちゅうし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "抽選",
+      "kana": "ちゅうせん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "中っ腹",
+      "kana": "ちゅうっぱら",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仲人",
+      "kana": "ちゅうにん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "庁",
+      "kana": "ちょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "徴収",
+      "kana": "ちょうしゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "長大",
+      "kana": "ちょうだい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "塵取り",
+      "kana": "ちりとり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "沈殿",
+      "kana": "ちんでん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "突っ張る",
+      "kana": "つっぱる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "筒",
+      "kana": "つつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "伝言",
+      "kana": "つてこと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "連なる",
+      "kana": "つらなる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "釣鐘",
+      "kana": "つりがね",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "梯子",
+      "kana": "ていし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "手数",
+      "kana": "てかず",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "手際",
+      "kana": "てぎわ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "手引き",
+      "kana": "てびき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "手回し",
+      "kana": "てまわし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "点火",
+      "kana": "てんか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "転回",
+      "kana": "てんかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "転居",
+      "kana": "てんきょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "点線",
+      "kana": "てんせん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "転任",
+      "kana": "てんにん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "出来物",
+      "kana": "できもの",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "出切る",
+      "kana": "できる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "出直し",
+      "kana": "でなおし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "棟",
+      "kana": "とう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "等",
+      "kana": "とう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "等級",
+      "kana": "とうきゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "丁々",
+      "kana": "とうとう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "冬眠",
+      "kana": "とうみん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "特技",
+      "kana": "とくぎ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "特産",
+      "kana": "とくさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "特派",
+      "kana": "とくは",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "特許",
+      "kana": "とっきょ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "殿様",
+      "kana": "とのさま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "灯",
+      "kana": "ともしび",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "取り替え",
+      "kana": "とりかえ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "取り次ぐ",
+      "kana": "とりつぐ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "取り混ぜる",
+      "kana": "とりまぜる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "蕩ける",
+      "kana": "とろける",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "働",
+      "kana": "どう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "動員",
+      "kana": "どういん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "同級",
+      "kana": "どうきゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "道場",
+      "kana": "どうじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "動的",
+      "kana": "どうてき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "独裁",
+      "kana": "どくさい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "独創",
+      "kana": "どくそう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "土産",
+      "kana": "どさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "土俵",
+      "kana": "どひょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "土木",
+      "kana": "どぼく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "何れ何れ",
+      "kana": "どれどれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "度忘れ",
+      "kana": "どわすれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "内陸",
+      "kana": "ないりく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "名残",
+      "kana": "なごり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "情け深い",
+      "kana": "なさけぶかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "生臭い",
+      "kana": "なまぐさい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "生温い",
+      "kana": "なまぬるい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "生身",
+      "kana": "なまみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "並びに",
+      "kana": "ならびに",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "成る丈",
+      "kana": "なるたけ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "慣れ",
+      "kana": "なれ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "難",
+      "kana": "なん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "南",
+      "kana": "なん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "日当",
+      "kana": "にっとう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "音",
+      "kana": "ね",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "鼠",
+      "kana": "ねず",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "熱量",
+      "kana": "ねつりょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "年号",
+      "kana": "ねんごう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "年輪",
+      "kana": "ねんりん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "農耕",
+      "kana": "のうこう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "納入",
+      "kana": "のうにゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "軒並み",
+      "kana": "のきなみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "配列",
+      "kana": "はいれつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "薄弱",
+      "kana": "はくじゃく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "橋渡し",
+      "kana": "はしわたし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "恥じらう",
+      "kana": "はじらう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "発芽",
+      "kana": "はつが",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "発病",
+      "kana": "はつびょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "果てる",
+      "kana": "はてる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "華々しい",
+      "kana": "はなばなしい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "原っぱ",
+      "kana": "はらっぱ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "判",
+      "kana": "はん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "版画",
+      "kana": "はんが",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "倍率",
+      "kana": "ばいりつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "漠然",
+      "kana": "ばくぜん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "罰",
+      "kana": "ばち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "伐",
+      "kana": "ばつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "判",
+      "kana": "ばん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "万",
+      "kana": "ばん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "延いては",
+      "kana": "ひいては",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "控室",
+      "kana": "ひかえしつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "比重",
+      "kana": "ひじゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "未",
+      "kana": "ひつじ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "標語",
+      "kana": "ひょうご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ひょっと",
+      "kana": "ひょっと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "肥料",
+      "kana": "ひりょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "微量",
+      "kana": "びりょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "歩",
+      "kana": "ふ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "複合",
+      "kana": "ふくごう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "不振",
+      "kana": "ふしん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "仏",
+      "kana": "ふつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "赴任",
+      "kana": "ふにん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "不便",
+      "kana": "ふびん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "普遍",
+      "kana": "ふへん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "文",
+      "kana": "ふみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ふんだん",
+      "kana": "ふんだん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ぶかぶか",
+      "kana": "ぶかぶか",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "斑",
+      "kana": "ぶち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "文化財",
+      "kana": "ぶんかざい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "分業",
+      "kana": "ぶんぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "文語",
+      "kana": "ぶんご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "分散",
+      "kana": "ぶんさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "分母",
+      "kana": "ぶんぼ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "平常",
+      "kana": "へいじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "並列",
+      "kana": "へいれつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "謙る",
+      "kana": "へりくだる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "偏",
+      "kana": "へん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "返還",
+      "kana": "へんかん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "穂",
+      "kana": "ほ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "保育",
+      "kana": "ほいく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "倣",
+      "kana": "ほう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "宝器",
+      "kana": "ほうき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "放出",
+      "kana": "ほうしゅつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "報ずる",
+      "kana": "ほうずる",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "飽和",
+      "kana": "ほうわ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "保温",
+      "kana": "ほおん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "乾",
+      "kana": "ほし",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "干し物",
+      "kana": "ほしもの",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "保母",
+      "kana": "ほぼ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "保養",
+      "kana": "ほよう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "捕吏",
+      "kana": "ほり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "本格",
+      "kana": "ほんかく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "本名",
+      "kana": "ほんみょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "卯",
+      "kana": "ぼう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "紡績",
+      "kana": "ぼうせき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ぼつぼつ",
+      "kana": "ぼつぼつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ぼやく",
+      "kana": "ぼやく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "巻",
+      "kana": "まき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "紛らわしい",
+      "kana": "まぎらわしい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "膜",
+      "kana": "まく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "股",
+      "kana": "また",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "真っ二つ",
+      "kana": "まっぷたつ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "纏め",
+      "kana": "まとめ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "間々",
+      "kana": "まま",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "鞠",
+      "kana": "まり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "真ん丸い",
+      "kana": "まんまるい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "見せ物",
+      "kana": "みせもの",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "密度",
+      "kana": "みつど",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "源",
+      "kana": "みなもと",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "民主",
+      "kana": "みんしゅ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "民俗",
+      "kana": "みんぞく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "婿",
+      "kana": "むこ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "結び",
+      "kana": "むすび",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "結び付き",
+      "kana": "むすびつき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "無念",
+      "kana": "むねん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "名産",
+      "kana": "めいさん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "盲点",
+      "kana": "もうてん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "模索",
+      "kana": "もさく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "以て",
+      "kana": "もって",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "基",
+      "kana": "もとい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "物好き",
+      "kana": "ものずき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "哉",
+      "kana": "かな",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "夜行",
+      "kana": "やぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "役場",
+      "kana": "やくば",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "優",
+      "kana": "やさ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "奴",
+      "kana": "やっこ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "有機",
+      "kana": "ゆうき",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "遊牧",
+      "kana": "ゆうぼく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "弓",
+      "kana": "ゆみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "揺らぐ",
+      "kana": "ゆらぐ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "養護",
+      "kana": "ようご",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "洋風",
+      "kana": "ようふう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "余興",
+      "kana": "よきょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "欲深い",
+      "kana": "よくふかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "横綱",
+      "kana": "よこづな",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "余所見",
+      "kana": "よそみ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "来場",
+      "kana": "らいじょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "酪農",
+      "kana": "らくのう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "利根",
+      "kana": "りこん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "立体",
+      "kana": "りったい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "立法",
+      "kana": "りっぽう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "流",
+      "kana": "りゅう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "了",
+      "kana": "りょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "領海",
+      "kana": "りょうかい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "両極",
+      "kana": "りょうきょく",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "領地",
+      "kana": "りょうち",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "輪",
+      "kana": "りん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "林業",
+      "kana": "りんぎょう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "類推",
+      "kana": "るいすい",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "冷蔵",
+      "kana": "れいぞう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "渡り鳥",
+      "kana": "わたりどり",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "和風",
+      "kana": "わふう",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "和文",
+      "kana": "わぶん",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "アワー",
+      "kana": "アワー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "インターチェンジ",
+      "kana": "インターチェンジ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "インターナショナル",
+      "kana": "インターナショナル",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ウェートレス",
+      "kana": "ウェートレス",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-verified-Chinese-gloss"
+    },
+    {
+      "written": "エアメール",
+      "kana": "エアメール",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "エレガント",
+      "kana": "エレガント",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "オートマチック",
+      "kana": "オートマチック",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "カムバック",
+      "kana": "カムバック",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "サンキュー",
+      "kana": "サンキュー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ジャンパー",
+      "kana": "ジャンパー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ジャンボ",
+      "kana": "ジャンボ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "スプリング",
+      "kana": "スプリング",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "セレモニー",
+      "kana": "セレモニー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "タイムリー",
+      "kana": "タイムリー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ダンプ",
+      "kana": "ダンプ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ティッシュペーパー",
+      "kana": "ティッシュペーパー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "デコレーション",
+      "kana": "デコレーション",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "トーン",
+      "kana": "トーン",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ドリル",
+      "kana": "ドリル",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ネガ",
+      "kana": "ネガ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ビールス",
+      "kana": "ビールス",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ファイト",
+      "kana": "ファイト",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "フィルター",
+      "kana": "フィルター",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "フォーム",
+      "kana": "フォーム",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ペア",
+      "kana": "ペア",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "マッサージ",
+      "kana": "マッサージ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ミセス",
+      "kana": "ミセス",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ヤング",
+      "kana": "ヤング",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "ルーズ",
+      "kana": "ルーズ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "レバー",
+      "kana": "レバー",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    },
+    {
+      "written": "レンジ",
+      "kana": "レンジ",
+      "levels": [
+        "n1"
+      ],
+      "reason": "missing-bilingual-example"
+    }
+  ]
+}

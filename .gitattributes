@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Offline manifests hash exact release bytes; preserve all static files verbatim.
+dist/** -text
