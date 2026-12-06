@@ -1,7 +1,7 @@
-import { emptyState, eligibleWords, statsFor, startSession, gradeWord, recordPractice, dayKey, isExam } from './lib/scheduler.js';
+import { emptyState, eligibleWords, statsFor, startSession, gradeWord, recordPractice, dayKey, isExam, validDailyNew, setDailyNew } from './lib/scheduler.js';
 import { readView, updateState, switchProfile, syncSnapshot } from './lib/storage.js';
 import { accountRequest, syncAccount } from './lib/accounts.js';
-import { createBackup, validateBackup } from './lib/backup.js';
+import { createBackup, validateBackup, applyBackup } from './lib/backup.js';
 import { buildPractice, PRACTICE_MODES } from './lib/practice.js';
 import { loadWords, loadPackManifest, offlineStatus, downloadPack } from './lib/content.js';
 import { renderShell, wordRows, offlinePanel, e, bytes } from './lib/ui.js';
@@ -368,7 +368,7 @@ async function confirmRestore() {
   actionLock = true;
   try {
     const restored = modal.backup.state;
-    await commit(next => Object.assign(next, restored), { redraw: false });
+    await commit(next => applyBackup(next, restored), { redraw: false });
     closeModal();
     render();
     await refreshStatus();
@@ -681,11 +681,11 @@ document.addEventListener('change', event => {
   delete input.dataset.inputDraft;
   let value = input.type === 'checkbox' ? input.checked : input.value;
   if (key === 'dailyNew') {
-    value = Number(value);
-    if (!Number.isInteger(value) || value < 5 || value > 100) { toast('每天的新词数量请设置为 5～100 的整数。'); render(); return; }
+    value = String(value).trim() === '' ? NaN : Number(value);
+    if (!validDailyNew(value)) { toast('每天的新词数量请设置为 0～1000 的整数。'); render(); return; }
   }
   if (key === 'exam' && !isExam(value)) return;
-  commit(next => { next.settings[key] = value; }).then(() => key === 'exam' ? refreshStatus() : null).catch(error => toast(readableError(error)));
+  commit(next => { if (key === 'dailyNew') setDailyNew(next, value); else next.settings[key] = value; }).then(() => key === 'exam' ? refreshStatus() : null).catch(error => toast(readableError(error)));
 });
 
 document.addEventListener('keydown', event => {

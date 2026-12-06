@@ -5,6 +5,7 @@ import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { emptyState } from '../dist/lib/scheduler.js';
 import { validateBackup } from '../dist/lib/backup.js';
+import { compareRestores } from '../dist/lib/sync-merge.js';
 
 const derive = promisify(scrypt);
 const hash = value => createHash('sha256').update(value).digest('hex');
@@ -133,6 +134,8 @@ export function createAccountService({ dbPath, publicOrigin, preview = true } = 
         }
         db.exec('BEGIN IMMEDIATE');
         try {
+          const current = JSON.parse(db.prepare('SELECT state FROM learning WHERE user_id=?').get(user.id).state);
+          if (compareRestores(state, current) < 0) throw new APIError(409, '账号已恢复备份，请刷新应用后重新同步。');
           const result = db.prepare('UPDATE learning SET revision=revision+1,state=? WHERE user_id=? AND revision=?').run(serialized, user.id, body.revision);
           if (!result.changes) throw new APIError(409, '其他设备刚刚同步，正在重新合并。');
           // Keep compact receipts so a very old lost acknowledgement is still

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>账号与数据说明 · 知序日语</title>
+<style>body{margin:0;background:#fafaf8;color:#292d37;font:16px/1.85 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:32px 22px 64px}h1{font-size:28px}h2{font-size:21px;margin-top:32px}li{margin:12px 0}a{color:#4258ad;overflow-wrap:anywhere}ul{padding-left:24px}</style></head>
+<body><main><a href="./#mine">返回知序日语</a><h1>账号与数据说明</h1>
+<p>更新日期：2026-12-06。本文说明知序日语 v1.2.0 的现有实现与仓库中的部署配置；自行部署的副本由相应维护者管理。</p>
+<h2>游客与账号分别保存什么</h2>
+<ul>
+<li><strong>游客模式</strong>：学习进度、收藏、易错词、学习统计、设置与未完成词卡保存在当前浏览器的 IndexedDB 中，不会以游客学习记录上传到账号同步接口。无需注册即可使用。</li>
+<li><strong>账号模式</strong>：服务器保存账号 ID、用户名、密码校验所需的随机盐与 scrypt 派生值，以及同步的学习记录、版本号和用于防止重复提交的操作凭据。服务端不以明文保存密码。</li>
+<li><strong>登录会话</strong>：浏览器通过 Cookie 保持登录，服务器保存会话令牌的哈希值、所属账号与有效期。线上配置使用 HTTPS 和 Secure、HttpOnly、SameSite Cookie，会话有效期为 30 天；会话到期不等于删除账号或学习记录。</li>
+<li><strong>词库与发音</strong>：离线资源按设备下载到浏览器缓存，不随账号同步。导出的 JSON 学习备份不包含密码或会话令牌，请自行保管。</li>
+<li><strong>访问与限速信息</strong>：网站请求会向服务器提供 IP 地址等常规连接信息；账号服务使用 IP 地址在进程内进行基础登录、注册限速。Nginx 还可能按部署配置记录访问日志，不能把游客模式理解为匿名网络访问。</li>
+</ul>
+<p>同步范围包括学习进度、收藏、易错词、每日统计、设置与未完成词卡。具体冲突规则见<a href="https://github.com/GDZZY-MAN/zhixu-japanese/blob/main/docs/ACCOUNTS-PREVIEW.md#同步范围与冲突规则" target="_blank" rel="noopener noreferrer">账号与同步说明</a>。</p>
+<h2>数据保存多久</h2>
+<ul>
+<li><strong>浏览器记录与缓存</strong>：保存在对应浏览器的网站数据中，可能因用户清理、浏览器存储回收或设备故障丢失。退出登录不会清除已经保存到本机的账号学习记录。</li>
+<li><strong>服务器账号与学习记录</strong>：当前代码没有按不活跃时间自动清理账号、学习记录或同步操作凭据的机制，尚未设定统一的到期删除期限。停止使用或退出登录不会删除这些数据。</li>
+<li><strong>服务端备份</strong>：仓库提供每日数据库快照配置，备份脚本在成功运行时只保留最近 14 份快照。14 份不等于保证 14 天内删除；实际备份时间受任务运行情况影响，也不会因退出登录立即清除备份。</li>
+<li><strong>访问日志</strong>：线上访问日志的具体保留期限尚未在本项目公布；不能以会话有效期或备份数量推断日志保存时间。</li>
+</ul>
+<h2>导出、清理与当前限制</h2>
+<ul>
+<li>可在「我的 → 导出备份」保存当前记录；清理网站数据前先确认需要的记录已导出或同步。</li>
+<li>清除浏览器中本站的网站数据会删除本机保存的游客与账号记录、登录状态和离线缓存，但不会删除服务器账号及已同步的数据。</li>
+<li>当前未提供密码找回、修改密码或自助账号删除功能，也没有可供用户直接操作的服务端学习记录删除入口。注册时请使用独立密码；如果不希望将学习记录保存到账号服务器，可以选择游客模式。</li>
+<li>数据库和用户备份不属于 GitHub 仓库内容。共用同一浏览器时，退出登录仍会保留账号在本机的学习记录，请使用可信的设备与浏览器配置。</li>
+</ul>
+<h2>联系与问题反馈</h2>
+<p>可通过 <a href="https://github.com/GDZZY-MAN/zhixu-japanese/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 向维护者询问数据处理方式或反馈问题。Issue 是公开页面，请只描述问题类型，不要上传密码、Cookie、学习备份或其他个人数据。</p>
+<p>目前尚未公布专用的私密数据请求渠道或固定处理时限。涉及具体账号的数据核验、删除方式与备份处理，需要维护者另行确认；本文不代表已经提供自动删号或即时删除服务。</p></main></body></html>

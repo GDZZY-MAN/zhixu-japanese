@@ -1,5 +1,5 @@
 import { emptyState, migrateState } from './scheduler.js';
-import { mergeStates } from './sync-merge.js';
+import { mergeStates, mergeGuestState } from './sync-merge.js';
 
 let connection;
 export function openDatabase() {
@@ -86,7 +86,7 @@ export function switchProfile(profile, { includeGuest = false, expectedProfile }
         read(`guest-import:${profile.id}`, imported => {
           read('main', guest => {
             const source = guest ?? emptyState();
-            store.put(mergeStates(imported ?? emptyState(), next, source), key);
+            store.put(mergeGuestState(imported ?? emptyState(), next, source), key);
             store.put(source, `guest-import:${profile.id}`);
             store.put(profile, 'active-profile'); done(profile);
           });

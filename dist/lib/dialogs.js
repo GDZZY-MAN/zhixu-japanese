@@ -3,7 +3,7 @@ import { PRACTICE_MODES } from './practice.js';
 import { accountForm } from './account-ui.js';
 import { e, icon, number, posLabel, examName, storageNotice } from './ui.js';
 
-const safeURL = value => /^https?:\/\//i.test(String(value ?? '')) || /^\.\/data\/[a-z0-9_.-]+\.json$/i.test(String(value ?? '')) ? e(value) : '';
+const safeURL = value => /^https?:\/\//i.test(String(value ?? '')) || value === './audio/NOTICE.txt' || /^\.\/data\/[a-z0-9_.-]+\.json$/i.test(String(value ?? '')) ? e(value) : '';
 const link = (url, label) => safeURL(url) ? `<a href="${safeURL(url)}" target="_blank" rel="noopener noreferrer">${e(label)}</a>` : e(label);
 const audio = (word, label = '播放单词发音') => `<button class="icon-button" data-action="audio" data-id="${e(word.id)}" aria-label="${label}">${icon('audio')}</button>`;
 const favorite = (word, state) => `<button class="icon-button ${state.favorites.includes(word.id) ? 'favorited' : ''}" data-action="favorite" data-id="${e(word.id)}" aria-label="${state.favorites.includes(word.id) ? '取消收藏' : '收藏单词'}" aria-pressed="${state.favorites.includes(word.id)}">${icon('star')}</button>`;
@@ -96,5 +96,5 @@ function sourcesDialog(ctx) {
 
 function restoreDialog(backup, ctx) {
   const data = backup.state;
-  return dialogFrame('确认恢复备份', `<div class="source-copy"><p>备份时间：${e(new Date(backup.exportedAt).toLocaleString('zh-CN'))}</p><div class="panel" style="margin:20px 0;background:#f2f4ff"><p>已学单词 <strong>${number(Object.keys(data.progress).length)}</strong> 个</p><p>收藏单词 <strong>${number(data.favorites.length)}</strong> 个</p><p>每日目标 <strong>${data.settings.dailyNew}</strong> 词 · ${examName(data.settings.exam)}</p></div><p>恢复会替换当前设备的学习记录、生词本、错题和设置。当前记录有 ${number(Object.keys(ctx.state.progress).length)} 个已学词。</p>${backup.dataVersion !== ctx.dataVersion ? '<p class="notice">备份与当前词库版本不同。现有词条会按原 ID 关联，暂时未收录的词条进度也会保留。</p>' : ''}</div><div class="backup-actions"><button class="button" data-action="confirm-restore">恢复备份</button><button class="button secondary" data-action="export-before-restore">先导出当前记录</button></div><button class="text-link" data-action="close-modal">取消</button>`);
+  return dialogFrame('确认恢复备份', `<div class="source-copy"><p>备份时间：${e(new Date(backup.exportedAt).toLocaleString('zh-CN'))}</p><div class="panel" style="margin:20px 0;background:#f2f4ff"><p>已学单词 <strong>${number(Object.keys(data.progress).length)}</strong> 个</p><p>收藏单词 <strong>${number(data.favorites.length)}</strong> 个</p><p>每日目标 <strong>${data.settings.dailyNew}</strong> 词 · ${examName(data.settings.exam)}</p></div><p>恢复会替换当前设备的学习记录、生词本、错题、统计和设置。${ctx.account?.profile ? "同步后，同一账号的其他设备也会采用这份恢复记录，恢复前尚未同步的记录不会再合入。" : ""}当前记录有 ${number(Object.keys(ctx.state.progress).length)} 个已学词。</p>${backup.dataVersion !== ctx.dataVersion ? '<p class="notice">备份与当前词库版本不同。现有词条会按原 ID 关联，暂时未收录的词条进度也会保留。</p>' : ''}</div><div class="backup-actions"><button class="button" data-action="confirm-restore">恢复备份</button><button class="button secondary" data-action="export-before-restore">先导出当前记录</button></div><button class="text-link" data-action="close-modal">取消</button>`);
 }

@@ -28,3 +28,6 @@ test-results/
 *.log
 
 jlpt-source/
+__pycache__/
+*.pyc
+*.pyo

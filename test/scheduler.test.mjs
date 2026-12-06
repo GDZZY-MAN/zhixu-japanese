@@ -1,9 +1,28 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { emptyState, gradeWord, DAY_MS, buildQueue, dayKey, statsFor, recordPractice, startSession } from '../dist/lib/scheduler.js';
+import { emptyState, gradeWord, DAY_MS, buildQueue, dayKey, statsFor, recordPractice, startSession, setDailyNew } from '../dist/lib/scheduler.js';
 
 const now = new Date(2026, 10, 28, 10).getTime();
 const words = Array.from({ length: 30 }, (_, index) => ({ id: `word-${index}`, jlpt: index < 25 ? 'n5' : 'n1', levels: index===0 ? ['n5','n1'] : [index < 25 ? 'n5' : 'n1'] }));
+
+test('zero target keeps due reviews and changing targets rebuilds unfinished sessions without losing completed work', () => {
+  const state = emptyState(now);
+  gradeWord(state, 'word-9', 'remember', now - 4 * DAY_MS);
+  gradeWord(state, 'word-1', 'remember', now);
+  startSession(state, words, now);
+  setDailyNew(state, 0);
+  assert.equal(state.session, null);
+  assert.deepEqual(startSession(state, words, now).ids, ['word-9']);
+  assert.equal(statsFor(state, words, now).newToday, 1);
+  setDailyNew(state, 1);
+  assert.deepEqual(startSession(state, words, now).ids, ['word-9']);
+  setDailyNew(state, 1000);
+  assert.equal(startSession(state, words, now).ids.length, 24);
+  const many = Array.from({ length: 1100 }, (_, i) => ({ id: `large-${i}`, jlpt: 'n5' }));
+  const fresh = emptyState(now); setDailyNew(fresh, 1000);
+  assert.equal(buildQueue(fresh, many, now).length, 1000);
+  for (const value of [-1, 1001, 0.5, NaN, '0']) assert.throws(() => setDailyNew(fresh, value));
+});
 
 test('new word progresses through 1,3,7,14,30,60 days; highest stage repeats', () => {
   const state = emptyState(now);

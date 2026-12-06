@@ -65,8 +65,8 @@ npm.cmd start
 容器构建前先运行 `npm run build`，镜像只复制运行所需静态文件与服务脚本，以非 root 用户运行，无生产 npm 依赖：
 
 ```sh
-docker build -t kotoba:1.1.3 .
-docker run --name kotoba --restart unless-stopped --read-only --cap-drop=ALL --security-opt=no-new-privileges -p 127.0.0.1:4173:4173 kotoba:1.1.3
+docker build -t kotoba:1.2.0 .
+docker run --name kotoba --restart unless-stopped --read-only --cap-drop=ALL --security-opt=no-new-privileges -p 127.0.0.1:4173:4173 kotoba:1.2.0
 ```
 
 在反向代理终止 TLS 并启用文本压缩。存活检查可请求 `/index.html` 并检查 HTTP 200；上线监测同时检查 `/sw.js`、`/data/packs.json` 和一条 MP3 范围请求。镜像未内置用户数据卷，因为用户数据保存在浏览器。

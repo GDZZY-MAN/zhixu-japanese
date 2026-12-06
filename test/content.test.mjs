@@ -1,6 +1,40 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { downloadPack, fetchWithTimeout } from '../dist/lib/content.js';
+import { downloadPack, fetchWithTimeout, pruneObsoleteContent } from '../dist/lib/content.js';
+
+test('old caches are removed only after every installed level has a complete replacement', async () => {
+  const names = ['caches', 'location'];
+  const descriptors = Object.getOwnPropertyDescriptors(globalThis);
+  const root = 'https://kotoba.test/app/';
+  const entries = new Map();
+  const put = (name, paths) => entries.set(name, new Set(paths.map(path => root + path)));
+  const marker = (version, exam) => `__offline__/${version}/${exam}`;
+  put('kotoba-content-test-v1', [marker('test-v1', 'n5'), 'data/n5.json']);
+  put('kotoba-content-old-n5', [marker('old-n5', 'n5'), 'audio/old.mp3']);
+  put('kotoba-content-old-mixed', [marker('old-mixed', 'n5'), marker('old-mixed', 'n4'), 'audio/shared.mp3']);
+  put('kotoba-content-partial', ['audio/partial.mp3']);
+  put('kotoba-content-other-app', ['../other/__offline__/other-app/n5', '../other/audio/a.mp3']);
+  put('unrelated', ['anything']);
+  Object.defineProperty(globalThis, 'location', { configurable: true, value: { href: root } });
+  Object.defineProperty(globalThis, 'caches', { configurable: true, value: {
+    keys: async () => [...entries.keys()],
+    open: async name => ({ keys: async () => [...entries.get(name)].map(url => new Request(url)) }),
+    delete: async name => entries.delete(name),
+  } });
+  try {
+    const manifest = usableManifest();
+    await pruneObsoleteContent(manifest);
+    assert.equal(entries.has('kotoba-content-old-n5'), false);
+    assert.equal(entries.has('kotoba-content-old-mixed'), true);
+    entries.get('kotoba-content-test-v1').add(root + marker('test-v1', 'n4'));
+    await pruneObsoleteContent(manifest);
+    assert.equal(entries.has('kotoba-content-old-mixed'), true, 'marker without files is not ready');
+    entries.get('kotoba-content-test-v1').add(root + 'data/n4.json');
+    await pruneObsoleteContent(manifest);
+    assert.equal(entries.has('kotoba-content-old-mixed'), false);
+    assert.deepEqual([...entries.keys()].sort(), ['kotoba-content-test-v1', 'kotoba-content-partial', 'kotoba-content-other-app', 'unrelated'].sort());
+  } finally { restoreGlobals(descriptors, names); }
+});
 
 function restoreGlobals(descriptors, names) {
   for (const name of names) {

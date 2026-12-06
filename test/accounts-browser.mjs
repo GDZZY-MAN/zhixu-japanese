@@ -35,6 +35,7 @@ async function edit(page, command, id) {
 async function login(page, username, register = false, includeGuest = false) {
   await page.locator('.account-panel [data-action="account-login"]').click();
   await page.getByRole('tab', { name: register ? '注册' : '登录', exact: true }).click();
+  assert.equal(await page.locator('#account-form a[href="./privacy.html"]').count(), 1);
   await page.locator('#account-username').fill(username);
   await page.locator('#account-password').fill(password);
   if (register) await page.locator('#account-confirm-password').fill(password);
@@ -106,13 +107,83 @@ for (const engine of (process.env.KOTOBA_ENGINE ? [process.env.KOTOBA_ENGINE] : 
     await wait(async () => (await first.locator('.account-status').textContent()).includes('已同步'));
     await sync(second);
     assert.equal(Object.values((await saved(second)).state.activity).reduce((sum, day) => sum + day.practiceCount, 0), 2);
+    // Restore through the actual file picker and confirmation UI, then sync a stale device.
+    await login(first, 'recovery', true);
+    await login(second, 'recovery');
+    for (const target of [0, 1000]) {
+      await first.locator('#daily-new').fill(String(target));
+      await first.locator('#daily-new').press('Tab');
+      await wait(async () => (await saved(first)).state.settings.dailyNew === target);
+      await sync(first); await sync(second);
+      assert.equal((await saved(second)).state.settings.dailyNew, target);
+    }
+    const blankBackup = await first.evaluate(async () => {
+      const { emptyState } = await import('./lib/scheduler.js');
+      const { createBackup } = await import('./lib/backup.js');
+      return JSON.stringify(createBackup(emptyState(), 'test'));
+    });
+    await first.evaluate(async () => {
+      const { updateState, readView } = await import('./lib/storage.js');
+      const { gradeWord, emptyState } = await import('./lib/scheduler.js');
+      const response = await fetch('./data/words.json'), data = await response.json();
+      const words = (Array.isArray(data) ? data : data.words).filter(word => word.levels.includes('n5')).slice(0, 20);
+      await updateState(state => {
+        Object.assign(state, emptyState());
+        for (const word of words) gradeWord(state, word.id, 'remember');
+      }, (await readView()).profile.id);
+    });
+    await sync(first); await sync(second);
+    assert.equal(Object.keys((await saved(second)).state.progress).length, 20);
+    await b.setOffline(true);
+    await first.locator('#backup-file').setInputFiles({ name: 'blank.json', mimeType: 'application/json', buffer: Buffer.from(blankBackup) });
+    await first.locator('[data-action="confirm-restore"]').click();
+    await wait(async () => Object.keys((await saved(first)).state.progress).length === 0);
+    await sync(first);
+    await b.setOffline(false);
+    await wait(() => second.locator('[data-action="account-sync"]').isEnabled());
+    await sync(second); await sync(first);
+    for (const page of [first, second]) {
+      const check = await page.evaluate(async () => {
+        const { readView } = await import('./lib/storage.js');
+        const { buildQueue, statsFor } = await import('./lib/scheduler.js');
+        const { words } = await import('./lib/content.js').then(m => m.loadWords());
+        const { state } = await readView();
+        return { learned: Object.keys(state.progress).length, today: statsFor(state, words).newToday, queue: buildQueue(state, words).length };
+      });
+      assert.deepEqual(check, { learned: 0, today: 0, queue: 20 });
+    }
+    await first.locator('[data-route="today"]:visible').first().click();
+    await first.locator('[data-action="study"]').click();
+    await first.locator('[data-action="reveal"]').click();
+    await first.locator('[data-rating="remember"]').click();
+    await first.locator('.close-button').click();
+    assert.equal(Object.keys((await saved(first)).state.progress).length, 1);
+    await first.locator('[data-route="mine"]:visible').first().click();
+    await first.locator('#daily-new').fill('0'); await first.locator('#daily-new').press('Tab');
+    await wait(async () => (await saved(first)).state.settings.dailyNew === 0);
+    await first.locator('[data-route="today"]:visible').first().click();
+    assert.match(await first.locator('.daily-target').textContent(), /今日不安排新词/);
+    assert.equal(await first.locator('.daily-target .course-progress span').evaluate(el => el.style.width), '0%');
+    await first.locator('[data-route="mine"]:visible').first().click();
+    const policy = await a.newPage();
+    await policy.goto(`${url}privacy.html`);
+    assert.match(await policy.locator('main').textContent(), /自助账号删除/);
+    await a.setOffline(true); await policy.reload();
+    assert.match(await policy.locator('h1').textContent(), /账号与数据说明/);
+    await policy.close(); await a.setOffline(false);
+    await first.locator('.about-actions [data-action="sources"]').click();
+    const notice = first.locator('.dialog a[href="./audio/NOTICE.txt"]');
+    assert.equal(await notice.count(), 1);
+    const noticeResponse = await first.request.get(new URL(await notice.getAttribute('href'), url).href);
+    assert.equal(noticeResponse.status(), 200);
+    await first.locator('.close-button').click();
     // A second tab must switch identity and discard its old study context.
     const tab = await a.newPage(); await tab.goto(`${url}#mine`); await tab.locator('.account-panel').waitFor();
     await first.locator('[data-action="account-logout"]').click();
     await wait(async () => !(await saved(tab)).profile && !(await tab.locator('.profile-card').textContent()).includes('alice'));
     assert.deepEqual((await saved(tab)).state.favorites, [ids[0]]);
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({ engine, passed: ['guest migration', 'account isolation', 'cross-browser sync', 'offline cold reopen', 'independent changes and removal merge', 'lost acknowledgement replay', 'cross-tab logout', 'mobile layout'] }));
+    console.log(JSON.stringify({ engine, passed: ['guest migration', 'account isolation', 'cross-browser sync', 'offline cold reopen', 'independent changes and removal merge', 'lost acknowledgement replay', 'restore and stale-device sync', 'zero and 1000 targets', 'continued study after restore', 'offline data policy', 'license link', 'cross-tab logout', 'mobile layout'] }));
   } catch (error) {
     await first.screenshot({ path: path.join(root, 'test-results', `${engine}-accounts-failure.png`), fullPage: true }).catch(() => {});
     console.error('Account status:', await first.locator('.account-status').textContent().catch(() => ''), 'Form:', await first.locator('#account-form-error').textContent().catch(() => ''));

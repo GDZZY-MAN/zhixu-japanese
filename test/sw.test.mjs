@@ -12,7 +12,7 @@ class TestCache {
   put(key, value) { this.entries.set(typeof key === 'string' ? key : key.url ?? String(key), value); }
 }
 
-test('service worker prefers active manifest content and falls back to other ready versions', async () => {
+test('service worker serves shell navigation and notices offline and prefers active content with fallback', async () => {
   const source = (await fs.readFile(new URL('../dist/sw.js', import.meta.url), 'utf8'))
     .replace("import { rangedResponse } from './lib/range.js';", 'const rangedResponse = async response => response;');
   const root = new URL('https://kotoba.test/app/');
@@ -30,7 +30,13 @@ test('service worker prefers active manifest content and falls back to other rea
   newer.put(newMarker, new Response(JSON.stringify({ version: 'new' })));
   const metadata = new TestCache();
   metadata.put(manifestUrl, new Response(JSON.stringify({ version: 'old' })));
+  const shell = new TestCache();
+  shell.put(new URL('./index.html', root).href, new Response('offline-app'));
+  shell.put(new URL('./privacy.html', root).href, new Response('offline-policy'));
+  shell.put(new URL('./audio/NOTICE.txt', root).href, new Response('offline-license'));
+  const shellVersion = /const SHELL_VERSION = '([^']+)'/.exec(source)[1];
   const cacheMap = new Map([
+    [`kotoba-shell:/app/:${shellVersion}`, shell],
     ['kotoba-content-old', active],
     ['kotoba-content-new', newer],
     ['kotoba-meta', metadata],
@@ -56,13 +62,17 @@ test('service worker prefers active manifest content and falls back to other rea
     fetch: async () => { networkCalls += 1; return new Response('network'); },
   });
   const fetchHandler = listeners.get('fetch');
-  async function request(url) {
+  async function request(url, mode = 'cors') {
     let result;
-    fetchHandler({ request: new Request(url), respondWith(value) { result = Promise.resolve(value); } });
+    fetchHandler({ request: { url: String(url), method: 'GET', cache: 'default', mode, headers: new Headers() }, respondWith(value) { result = Promise.resolve(value); } });
     return result;
   }
 
   assert.equal(await (await request(asset)).text(), 'active-old-bytes');
   assert.equal(await (await request(fallbackAsset)).text(), 'fallback-new-bytes');
+  assert.equal(await (await request(root, 'navigate')).text(), 'offline-app');
+  assert.equal(await (await request(new URL('index.html', root), 'navigate')).text(), 'offline-app');
+  assert.equal(await (await request(new URL('privacy.html', root), 'navigate')).text(), 'offline-policy');
+  assert.equal(await (await request(new URL('audio/NOTICE.txt', root), 'navigate')).text(), 'offline-license');
   assert.equal(networkCalls, 0);
 });

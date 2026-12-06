@@ -1,4 +1,4 @@
-import { emptyState, DEFAULT_SETTINGS, isExam, migrateState } from './scheduler.js';
+import { emptyState, DEFAULT_SETTINGS, isExam, migrateState, validDailyNew } from './scheduler.js';
 
 const dangerous = new Set(['__proto__', 'prototype', 'constructor']);
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -11,6 +11,14 @@ export function createBackup(state, dataVersion, now = Date.now()) {
   return { app: 'kotoba-jlpt', schemaVersion: 1, dataVersion, exportedAt: new Date(now).toISOString(), state: structuredClone(state) };
 }
 
+// A restore replaces one complete learning history, including its daily totals.
+export function applyBackup(state, restored, now = Date.now(), id = crypto.randomUUID()) {
+  const at = Math.max(now, (state.meta.restore?.at ?? 0) + 1, (restored.meta.restore?.at ?? 0) + 1);
+  Object.assign(state, structuredClone(restored));
+  state.meta.restore = { at, id };
+  return state;
+}
+
 export function validateBackup(input) {
   if (!record(input) || !['kotoba-jlpt','kotoba-cjt'].includes(input.app)) throw new Error('这不是知序日语学习备份文件。');
   if (input.schemaVersion !== 1) throw new Error('暂不支持这个备份版本，请使用对应版本的应用。');
@@ -20,7 +28,7 @@ export function validateBackup(input) {
   if (!stringArray(source.favorites)) fail();
   const result = emptyState();
   const settings = source.settings;
-  if (!(isExam(settings.exam) || ['cjt4','cjt6'].includes(settings.exam)) || !Number.isInteger(settings.dailyNew) || settings.dailyNew < 5 || settings.dailyNew > 100) fail();
+  if (!(isExam(settings.exam) || ['cjt4','cjt6'].includes(settings.exam)) || !validDailyNew(settings.dailyNew)) fail();
   for (const key of ['showKana', 'autoAudio']) if (typeof settings[key] !== 'boolean') fail();
   result.settings = Object.fromEntries(Object.keys(DEFAULT_SETTINGS).map(key => [key, settings[key]]));
   if (Object.keys(source.progress).length > 100000) fail();
@@ -45,6 +53,11 @@ export function validateBackup(input) {
   }
   if (!record(source.meta) || !finite(source.meta.createdAt) || !(source.meta.lastBackupAt === null || finite(source.meta.lastBackupAt))) fail();
   result.meta = { createdAt: source.meta.createdAt, lastBackupAt: source.meta.lastBackupAt };
+  if (source.meta.restore !== undefined) {
+    const restore = source.meta.restore;
+    if (!record(restore) || !Number.isSafeInteger(restore.at) || !finite(restore.at) || restore.at < 1 || typeof restore.id !== 'string' || !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(restore.id)) fail();
+    result.meta.restore = { at: restore.at, id: restore.id };
+  }
   if (source.session !== null && source.session !== undefined) {
     const session = source.session;
     if (!record(session) || !(isExam(session.exam) || ['cjt4','cjt6'].includes(session.exam)) || !stringArray(session.ids) || !Number.isInteger(session.cursor) || session.cursor < 0 || session.cursor > session.ids.length || typeof session.revealed !== 'boolean' || !finite(session.startedAt)) fail();

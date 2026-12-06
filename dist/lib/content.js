@@ -112,6 +112,31 @@ const hex = buffer => [...new Uint8Array(buffer)].map(byte => byte.toString(16).
 export const cacheName = version => `kotoba-content-${version}`;
 const markerUrl = (exam, version) => new URL(`./__offline__/${version}/${exam}`, location.href).href;
 
+// Retain an old version until every completed level in it has a ready replacement.
+// Partial downloads without completion markers remain available for resuming.
+export async function pruneObsoleteContent(packManifest) {
+  const activeName = cacheName(packManifest.version);
+  const active = await caches.open(activeName);
+  const activeKeys = new Set((await active.keys()).map(request => request.url));
+  const ready = new Set();
+  for (const exam of EXAMS) {
+    if (activeKeys.has(markerUrl(exam, packManifest.version)) && packManifest.packs[exam].files.every(file => activeKeys.has(new URL(file.path, location.href).href))) ready.add(exam);
+  }
+  if (!ready.size) return;
+  const root = new URL('./', location.href).href;
+  for (const name of await caches.keys()) {
+    if (!name.startsWith('kotoba-content-') || name === activeName) continue;
+    const version = name.slice('kotoba-content-'.length);
+    const old = await caches.open(name);
+    const keys = (await old.keys()).map(request => request.url);
+    const markers = new Map(EXAMS.map(exam => [markerUrl(exam, version), exam]));
+    const levels = keys.filter(url => markers.has(url)).map(url => markers.get(url));
+    // Caches are origin-wide. Do not delete resources owned by another app path.
+    const owned = keys.every(url => markers.has(url) || (url.startsWith(root) && /^(?:audio\/|data\/)/.test(url.slice(root.length))));
+    if (owned && levels.length && levels.every(exam => ready.has(exam))) await caches.delete(name);
+  }
+}
+
 export async function offlineStatus(exam, packManifest) {
   if (!('caches' in globalThis) || !packManifest) return { ready: false, cached: 0, total: 0 };
   const pack = packManifest.packs[exam];
@@ -200,6 +225,7 @@ export async function downloadPack(exam, packManifest, { onProgress = () => {}, 
   const metadata = await caches.open('kotoba-meta');
   await metadata.put(new URL('./__kotoba_manifest__', location.href), new Response(JSON.stringify(packManifest), { headers: { 'Content-Type': 'application/json' } }));
   manifest = packManifest;
+  try { await pruneObsoleteContent(packManifest); } catch { /* Cleanup can retry after the next successful download. */ }
   try { await navigator.storage?.persist?.(); } catch { /* Persistence is optional; backup remains available. */ }
   return offlineStatus(exam, packManifest);
 }

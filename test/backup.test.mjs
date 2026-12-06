@@ -1,7 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { emptyState, gradeWord, recordPractice } from '../dist/lib/scheduler.js';
-import { createBackup, validateBackup } from '../dist/lib/backup.js';
+import { createBackup, validateBackup, applyBackup } from '../dist/lib/backup.js';
+
+test('backup round-trip preserves boundary targets and the restore marker', () => {
+  for (const dailyNew of [0, 1, 1000]) {
+    const state = emptyState(); state.settings.dailyNew = dailyNew;
+    applyBackup(state, structuredClone(state));
+    assert.deepEqual(validateBackup(createBackup(state, 'test')).state, state);
+  }
+  const backup = createBackup(emptyState(), 'test');
+  for (const restore of [{ at: -1, id: 'bad' }, { at: Date.now(), id: '__proto__' }, null]) {
+    backup.state.meta.restore = restore;
+    assert.throws(() => validateBackup(backup));
+  }
+});
 
 test('backup round-trip preserves progress, favorites, settings, weak words, session', () => {
   const state = emptyState(1700000000000);

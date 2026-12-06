@@ -2,8 +2,8 @@ import { spawnSync } from 'node:child_process';
 
 // Use the same Node runtime for every step and propagate failures to CI.
 const groups = {
-  build: [['tools/prepare-packs.mjs'], ['tools/check.mjs']],
-  portable: [['tools/prepare-packs.mjs'], ['tools/check.mjs'], ['tools/build-portable.mjs']],
+  build: [['tools/prepare-privacy.mjs'], ['tools/prepare-packs.mjs'], ['tools/check.mjs']],
+  portable: [['tools/prepare-privacy.mjs'], ['tools/prepare-packs.mjs'], ['tools/check.mjs'], ['tools/build-portable.mjs']],
   validate: [['--test', 'test/*.test.mjs'], ['tools/check.mjs']],
 };
 const steps = groups[process.argv[2]];

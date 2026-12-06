@@ -15,6 +15,7 @@ export function accountPanel(ctx) {
     <p>${profile ? `当前账号 <strong>${e(profile.username)}</strong>。学习先保存在本机，联网后自动同步。` : '游客可直接学习。登录后，可在使用同一账号的浏览器之间同步学习记录。'}</p>
     <p class="account-status" role="status">${e(account.status || (ready ? '账号服务已就绪' : account.available === false ? '当前站点未启用账号服务，游客学习不受影响。' : '正在检查账号服务…'))}</p>
     ${last && profile ? `<p class="tiny muted">最近同步：${e(last)}</p>` : ''}
+    <p class="tiny muted"><a href="./privacy.html" target="_blank" rel="noopener noreferrer">账号与数据说明</a></p>
     <div class="account-actions">${profile ? `<button class="button secondary" data-action="account-sync" ${account.busy || !ready ? 'disabled' : ''}>立即同步</button><button class="text-link" data-action="account-login" ${account.busy ? 'disabled' : ''}>切换账号</button><button class="text-link" data-action="account-logout" ${account.busy ? 'disabled' : ''}>退出到游客</button>` : `<button class="button" data-action="account-login">登录 / 注册</button>`}</div>
     <p class="tiny muted">${profile ? '退出后保留此账号在本机的记录，游客记录另行保存。共用设备时请及时退出，并保管好备份。' : account.preview ? '预览账号仅保存在当前测试服务器。' : '登录后，学习记录会保存到账号服务器；游客记录仅保存在本机。'}</p></section>`;
 }
@@ -35,6 +36,7 @@ export function accountForm(ctx, { mode = 'login', showPassword = false } = {}) 
       <p id="account-form-error" class="account-error" role="alert"></p>
       <button class="button account-submit" type="submit" ${!ready || account.busy ? 'disabled' : ''}>${account.busy ? (register ? '正在创建…' : '正在登录…') : register ? '创建账号' : '登录'}</button>
     </div>
+    <p class="tiny muted">${register ? "创建账号前，请阅读" : "查看"}<a href="./privacy.html" target="_blank" rel="noopener noreferrer">账号与数据说明</a>，了解数据保存、备份与删除限制。</p>
     <p class="account-form-footer"><span class="account-preview-dot" aria-hidden="true"></span>${account.preview ? '本地预览 · 请使用测试密码' : '请妥善保管密码'}，暂不支持找回密码</p>
   </form>`;
 }

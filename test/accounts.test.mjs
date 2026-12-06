@@ -5,8 +5,9 @@ import { DatabaseSync } from 'node:sqlite';
 import fs from 'node:fs/promises';
 import { startAccountPreview } from '../tools/serve-accounts.mjs';
 import { startAccountAPI } from '../tools/serve-account-api.mjs';
-import { emptyState, gradeWord, recordPractice } from '../dist/lib/scheduler.js';
-import { mergeStates } from '../dist/lib/sync-merge.js';
+import { emptyState, gradeWord, recordPractice, buildQueue, statsFor } from '../dist/lib/scheduler.js';
+import { applyBackup, createBackup, validateBackup } from '../dist/lib/backup.js';
+import { mergeStates, mergeGuestState } from '../dist/lib/sync-merge.js';
 
 async function fixture(run, dbPath = ':memory:') {
   const server = await startAccountPreview({ port: 0, dbPath });
@@ -24,6 +25,78 @@ async function fixture(run, dbPath = ':memory:') {
 }
 const credentials = { username: 'alice', password: 'test-password-1234' };
 const payload = (user, state, revision = 0) => ({ userId: user.id, state, revision, operationId: randomUUID() });
+
+test('explicit guest import adds records across different restore histories without replacing the account', () => {
+  for (const restoredAccount of [false, true]) {
+    const account = emptyState(), guest = emptyState();
+    if (restoredAccount) applyBackup(account, emptyState());
+    applyBackup(guest, emptyState());
+    gradeWord(account, 'account-word', 'remember');
+    gradeWord(guest, 'guest-word', 'remember');
+    recordPractice(guest, 'guest-word', 'meaning', true);
+    const merged = mergeGuestState(emptyState(), account, guest);
+    assert.deepEqual(Object.keys(merged.progress).sort(), ['account-word', 'guest-word']);
+    assert.deepEqual(merged.meta.restore, account.meta.restore);
+    const again = mergeGuestState(guest, merged, guest);
+    assert.equal(Object.values(again.activity)[0].practiceCount, 1);
+  }
+});
+
+test('restoring an empty backup replaces daily totals across sync and stale devices', async () => fixture(async ({ client }) => {
+  const api = client(), user = (await api('register', credentials)).data.user;
+  const now = Date.now();
+  const words = Array.from({ length: 25 }, (_, i) => ({ id: `word-${i}`, jlpt: 'n5' }));
+  const original = emptyState(now);
+  for (const word of words.slice(0, 20)) gradeWord(original, word.id, 'remember', now);
+  recordPractice(original, words[0].id, 'meaning', false, { now });
+  assert.equal((await api('sync', payload(user, original), 'PUT')).status, 200);
+  const restored = structuredClone(original);
+  applyBackup(restored, validateBackup(createBackup(emptyState(now), 'test')).state, now);
+  const merged = mergeStates(original, restored, original);
+  assert.equal((await api('sync', payload(user, merged, 1), 'PUT')).status, 200);
+  const remote = (await api('sync')).data.state;
+  assert.deepEqual(remote, restored);
+  const staleDevice = structuredClone(original);
+  gradeWord(staleDevice, words[20].id, 'remember', now + 1);
+  // Even a stale client submitting with the latest server revision cannot undo a restore.
+  assert.equal((await api('sync', payload(user, staleDevice, 2), 'PUT')).status, 409);
+  const second = mergeStates(original, staleDevice, remote);
+  assert.deepEqual(second, restored);
+  assert.equal(statsFor(second, words, now).newToday, 0);
+  assert.equal(buildQueue(second, words, now).length, 20);
+  gradeWord(second, words[0].id, 'remember', now + 2);
+  const next = mergeStates(restored, restored, second);
+  assert.equal(statsFor(next, words, now).newToday, 1);
+  assert.equal(buildQueue(next, words, now).length, 19);
+  assert.deepEqual(mergeStates(original, restored, original), restored, 'in-flight old acknowledgements must not undo restore');
+}));
+
+test('independent work after the same restore merges, and later restores win deterministically', () => {
+  const base = emptyState();
+  const restored = applyBackup(structuredClone(base), emptyState());
+  const a = structuredClone(restored), b = structuredClone(restored);
+  gradeWord(a, 'a', 'remember'); gradeWord(b, 'b', 'remember');
+  const combined = mergeStates(base, a, b);
+  assert.deepEqual(Object.keys(combined.progress).sort(), ['a', 'b']);
+  const later = applyBackup(structuredClone(combined), emptyState(), restored.meta.restore.at - 10);
+  assert.ok(later.meta.restore.at > restored.meta.restore.at);
+  assert.deepEqual(mergeStates(restored, combined, later), later);
+  assert.deepEqual(mergeStates(restored, later, combined), later);
+});
+
+test('account API accepts the complete daily target range and rejects invalid targets', async () => fixture(async ({ client }) => {
+  const api = client(), user = (await api('register', credentials)).data.user;
+  let revision = 0;
+  for (const dailyNew of [0, 1, 100, 101, 1000]) {
+    const state = emptyState(); state.settings.dailyNew = dailyNew;
+    const response = await api('sync', payload(user, state, revision), 'PUT');
+    assert.equal(response.status, 200); revision = response.data.revision;
+  }
+  for (const dailyNew of [-1, 1001, 1.5, '20', null]) {
+    const state = emptyState(); state.settings.dailyNew = dailyNew;
+    assert.equal((await api('sync', payload(user, state, revision), 'PUT')).status, 400);
+  }
+}));
 
 test('registration, login and logout isolate accounts and protect sync endpoints', async () => fixture(async ({ client }) => {
   const a = client(), b = client(), other = client();

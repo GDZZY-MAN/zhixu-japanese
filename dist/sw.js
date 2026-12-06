@@ -1,7 +1,7 @@
 import { rangedResponse } from './lib/range.js';
 
-const SHELL_VERSION = 'shell-b973772e39fbcd16';
-const SHELL_FILES = ['./', './index.html', './boot.js', './styles.css', './app.js', './manifest.webmanifest', './icons/favicon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './lib/scheduler.js', './lib/storage.js', './lib/accounts.js', './lib/account-ui.js', './lib/sync-merge.js', './lib/backup.js', './lib/practice.js', './lib/content.js', './lib/range.js', './lib/ui.js', './lib/dialogs.js', './data/packs.json', './data/attribution.json'];
+const SHELL_VERSION = 'shell-307181f962c469e0';
+const SHELL_FILES = ['./', './index.html', './privacy.html', './audio/NOTICE.txt', './boot.js', './styles.css', './app.js', './manifest.webmanifest', './icons/favicon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './lib/scheduler.js', './lib/storage.js', './lib/accounts.js', './lib/account-ui.js', './lib/sync-merge.js', './lib/backup.js', './lib/practice.js', './lib/content.js', './lib/range.js', './lib/ui.js', './lib/dialogs.js', './data/packs.json', './data/attribution.json'];
 const ROOT = new URL('./', self.location.href);
 const SHELL_PREFIX = `kotoba-shell:${ROOT.pathname}:`;
 const SHELL_CACHE = SHELL_PREFIX + SHELL_VERSION;
@@ -56,7 +56,7 @@ self.addEventListener('fetch', event => {
   // Account responses must never enter the offline/shared resource caches.
   if (url.pathname.startsWith('/api/')) return;
   if (request.headers.has('X-Kotoba-Download') || request.cache === 'reload') return;
-  if (url.pathname.includes('/audio/') || url.pathname.endsWith('/data/words.json')) {
+  if ((url.pathname.includes('/audio/') && url.pathname !== new URL('./audio/NOTICE.txt', ROOT).pathname) || url.pathname.endsWith('/data/words.json')) {
     event.respondWith(contentResponse(request));
     return;
   }

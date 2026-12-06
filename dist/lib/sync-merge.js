@@ -17,7 +17,27 @@ function mapMerge(base = {}, local = {}, remote = {}, conflict) {
   return result;
 }
 
+export function compareRestores(local, remote) {
+  const a = local.meta.restore, b = remote.meta.restore;
+  return (a?.at ?? 0) - (b?.at ?? 0) || (a?.id ?? '').localeCompare(b?.id ?? '');
+}
+
+// Guest import is an explicit addition to the account, not an account restore.
+export function mergeGuestState(previousImport, account, guest) {
+  const alignHistory = state => {
+    const aligned = copy(state);
+    if (account.meta.restore) aligned.meta.restore = copy(account.meta.restore);
+    else delete aligned.meta.restore;
+    return aligned;
+  };
+  return mergeStates(alignHistory(previousImport), account, alignHistory(guest));
+}
+
 export function mergeStates(base = emptyState(), local, remote) {
+  // Never merge records from before a restore back into the restored history.
+  const restoreOrder = compareRestores(local, remote);
+  if (restoreOrder) return copy(restoreOrder > 0 ? local : remote);
+  if (compareRestores(base, local)) base = emptyState();
   const result = emptyState();
   result.settings = mapMerge(base.settings, local.settings, remote.settings);
   result.progress = mapMerge(base.progress, local.progress, remote.progress, (a, b) => {
@@ -47,6 +67,7 @@ export function mergeStates(base = emptyState(), local, remote) {
   }
   result.session = choose(base.session, local.session, remote.session);
   result.meta = { createdAt: Math.min(local.meta.createdAt, remote.meta.createdAt), lastBackupAt: Math.max(local.meta.lastBackupAt ?? 0, remote.meta.lastBackupAt ?? 0) || null };
+  if (local.meta.restore) result.meta.restore = copy(local.meta.restore);
   return result;
 }
 

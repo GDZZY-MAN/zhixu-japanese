@@ -3,6 +3,12 @@ export const DAY_MS = 86_400_000;
 export const LEVELS = Object.freeze(['n5', 'n4', 'n3', 'n2', 'n1']);
 export const isExam = value => LEVELS.includes(value);
 export const DEFAULT_SETTINGS = Object.freeze({ exam: 'n5', dailyNew: 20, showKana: true, autoAudio: false });
+export const validDailyNew = value => Number.isInteger(value) && value >= 0 && value <= 1000;
+export function setDailyNew(state, value) {
+  if (!validDailyNew(value)) throw new Error('每天的新词数量请设置为 0～1000 的整数。');
+  if (state.settings.dailyNew !== value) state.session = null;
+  state.settings.dailyNew = value;
+}
 export function migrateState(state) {
   if (!isExam(state.settings.exam)) { state.settings.exam = 'n5'; state.session = null; }
   if (state.session && !isExam(state.session.exam)) state.session = null;
