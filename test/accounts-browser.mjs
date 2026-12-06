@@ -177,13 +177,59 @@ for (const engine of (process.env.KOTOBA_ENGINE ? [process.env.KOTOBA_ENGINE] : 
     const noticeResponse = await first.request.get(new URL(await notice.getAttribute('href'), url).href);
     assert.equal(noticeResponse.status(), 200);
     await first.locator('.close-button').click();
+    // Keep a task local while a different device changes the daily target.
+    await login(first, 'targets', true);
+    await login(second, 'targets');
+    for (const target of [0, 5]) {
+      await second.locator('#daily-new').fill('20'); await second.locator('#daily-new').press('Tab');
+      await wait(async () => (await saved(second)).state.settings.dailyNew === 20);
+      await sync(second); await sync(first);
+      const before = Object.keys((await saved(first)).state.progress).length;
+      await a.route('**/api/sync', request => request.abort());
+      await first.locator('[data-route="today"]:visible').first().click();
+      await first.locator('[data-action="study"]').click();
+      for (let i = 0; i < 2; i++) {
+        await first.locator('[data-action="reveal"]').click();
+        await first.locator('[data-rating="remember"]').click();
+      }
+      await first.locator('.close-button').click();
+      await first.locator('[data-route="mine"]:visible').first().click();
+      await second.locator('#daily-new').fill(String(target)); await second.locator('#daily-new').press('Tab');
+      await wait(async () => (await saved(second)).state.settings.dailyNew === target);
+      await sync(second);
+      await a.unroute('**/api/sync');
+      await sync(first); await sync(second);
+      const merged = (await saved(first)).state;
+      assert.equal(merged.settings.dailyNew, target);
+      assert.equal(merged.session, null, 'a stale task must not survive a conflicting target change');
+      assert.equal(Object.keys(merged.progress).length, before + 2, 'completed words must be retained');
+      await first.locator('[data-route="today"]:visible').first().click();
+      await first.locator('[data-action="study"]').click();
+      if (target === 0) {
+        assert.equal(await first.locator('.study-word').count(), 0);
+        await first.locator('.close-button').click();
+      } else {
+        const state = (await saved(first)).state;
+        assert.equal(state.session.ids.length - state.session.cursor, target - before - 2);
+        // A settings write can reach storage just before the UI receives its notification.
+        await first.locator('[data-action="reveal"]').click();
+        await first.evaluate(async () => {
+          const { updateState } = await import('./lib/storage.js');
+          await updateState(state => { state.settings.dailyNew = 0; });
+        });
+        await first.locator('[data-rating="remember"]').click();
+        assert.equal(Object.keys((await saved(first)).state.progress).length, before + 2, 'an already revealed stale card must not be graded');
+        await first.locator('.close-button').click();
+      }
+      await first.locator('[data-route="mine"]:visible').first().click();
+    }
     // A second tab must switch identity and discard its old study context.
     const tab = await a.newPage(); await tab.goto(`${url}#mine`); await tab.locator('.account-panel').waitFor();
     await first.locator('[data-action="account-logout"]').click();
     await wait(async () => !(await saved(tab)).profile && !(await tab.locator('.profile-card').textContent()).includes('alice'));
     assert.deepEqual((await saved(tab)).state.favorites, [ids[0]]);
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({ engine, passed: ['guest migration', 'account isolation', 'cross-browser sync', 'offline cold reopen', 'independent changes and removal merge', 'lost acknowledgement replay', 'restore and stale-device sync', 'zero and 1000 targets', 'continued study after restore', 'offline data policy', 'license link', 'cross-tab logout', 'mobile layout'] }));
+    console.log(JSON.stringify({ engine, passed: ['guest migration', 'account isolation', 'cross-browser sync', 'offline cold reopen', 'independent changes and removal merge', 'lost acknowledgement replay', 'restore and stale-device sync', 'zero and 1000 targets', 'continued study after restore', 'offline data policy', 'license link', 'cross-device target reductions to zero and five', 'stale revealed card blocked before grading', 'cross-tab logout', 'mobile layout'] }));
   } catch (error) {
     await first.screenshot({ path: path.join(root, 'test-results', `${engine}-accounts-failure.png`), fullPage: true }).catch(() => {});
     console.error('Account status:', await first.locator('.account-status').textContent().catch(() => ''), 'Form:', await first.locator('#account-form-error').textContent().catch(() => ''));

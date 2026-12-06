@@ -39,14 +39,35 @@ export function activityForWrite(state, now) {
   return state.activity[dayKey(now)] ??= { newIds: [], reviewIds: [], practiceCount: 0, correct: 0 };
 }
 
+function remainingNew(state, words, now) {
+  const knownIds = new Set(words.map(word => word.id));
+  const learnedToday = getActivity(state, now).newIds.filter(id => knownIds.has(id)).length;
+  return Math.max(0, state.settings.dailyNew - learnedToday);
+}
+
+// A resumed or already open task must respect settings and work synced elsewhere.
+export function reconcileSession(state, words, now = Date.now()) {
+  const session = state.session;
+  if (!session || session.cursor >= session.ids.length) return session;
+  if (session.exam !== state.settings.exam) return state.session = null;
+  let remaining = remainingNew(state, words, now);
+  const pending = session.ids.slice(session.cursor).filter(id => {
+    if (state.progress[id]) return true;
+    if (remaining <= 0) return false;
+    remaining -= 1;
+    return true;
+  });
+  if (!pending.length) return state.session = null;
+  if (pending[0] !== session.ids[session.cursor]) session.revealed = false;
+  session.ids = [...session.ids.slice(0, session.cursor), ...pending];
+  return session;
+}
+
 export function buildQueue(state, words, now = Date.now()) {
   const eligible = eligibleWords(words, state.settings.exam);
   const due = eligible.filter(word => state.progress[word.id]?.dueAt <= now)
     .sort((a, b) => state.progress[a.id].dueAt - state.progress[b.id].dueAt);
-  const knownIds = new Set(words.map(word => word.id));
-  const learnedToday = getActivity(state, now).newIds.filter(id => knownIds.has(id)).length;
-  const remaining = Math.max(0, state.settings.dailyNew - learnedToday);
-  const fresh = eligible.filter(word => !state.progress[word.id]).slice(0, remaining);
+  const fresh = eligible.filter(word => !state.progress[word.id]).slice(0, remainingNew(state, words, now));
   return [...due, ...fresh].map(word => word.id);
 }
 
@@ -107,6 +128,7 @@ export function streakDays(state, now = Date.now()) {
 }
 
 export function startSession(state, words, now = Date.now()) {
+  reconcileSession(state, words, now);
   if (state.session && state.session.cursor < state.session.ids.length && state.session.exam === state.settings.exam) return state.session;
   const ids = buildQueue(state, words, now);
   if (!ids.length) return state.session = null;

@@ -1,4 +1,4 @@
-import { emptyState, eligibleWords, statsFor, startSession, gradeWord, recordPractice, dayKey, isExam, validDailyNew, setDailyNew } from './lib/scheduler.js';
+import { emptyState, eligibleWords, statsFor, startSession, gradeWord, recordPractice, dayKey, isExam, validDailyNew, setDailyNew, reconcileSession } from './lib/scheduler.js';
 import { readView, updateState, switchProfile, syncSnapshot } from './lib/storage.js';
 import { accountRequest, syncAccount } from './lib/accounts.js';
 import { createBackup, validateBackup, applyBackup } from './lib/backup.js';
@@ -153,7 +153,11 @@ function savingError(error) {
 function commit(mutate, { redraw = true } = {}) {
   const expectedProfile = profile?.id ?? null;
   const pending = mutationQueue.catch(() => {}).then(async () => {
-    const saved = await updateState(mutate, expectedProfile);
+    const saved = await updateState(next => {
+      reconcileSession(next, words);
+      mutate(next);
+      reconcileSession(next, words);
+    }, expectedProfile);
     if (state.settings.exam !== saved.settings.exam) packStatus = { ready: false };
     state = saved;
     hasReadableState = true;
@@ -181,6 +185,7 @@ function syncState() {
     const changed = JSON.stringify(saved) !== JSON.stringify(state) || Boolean(storageError);
     if (state.settings.exam !== saved.settings.exam) packStatus = { ready: false };
     state = saved;
+    reconcileSession(state, words);
     hasReadableState = true;
     storageError = '';
     if (changed || identityChanged) render();
@@ -768,6 +773,7 @@ async function boot() {
     packManifest = manifest;
     applyContent(content);
     state = saved;
+    reconcileSession(state, words);
     render();
     restoreDialogFromHistory();
     await refreshStatus();

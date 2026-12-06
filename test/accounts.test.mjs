@@ -5,7 +5,7 @@ import { DatabaseSync } from 'node:sqlite';
 import fs from 'node:fs/promises';
 import { startAccountPreview } from '../tools/serve-accounts.mjs';
 import { startAccountAPI } from '../tools/serve-account-api.mjs';
-import { emptyState, gradeWord, recordPractice, buildQueue, statsFor } from '../dist/lib/scheduler.js';
+import { emptyState, gradeWord, recordPractice, buildQueue, statsFor, startSession, setDailyNew } from '../dist/lib/scheduler.js';
 import { applyBackup, createBackup, validateBackup } from '../dist/lib/backup.js';
 import { mergeStates, mergeGuestState } from '../dist/lib/sync-merge.js';
 
@@ -25,6 +25,25 @@ async function fixture(run, dbPath = ':memory:') {
 }
 const credentials = { username: 'alice', password: 'test-password-1234' };
 const payload = (user, state, revision = 0) => ({ userId: user.id, state, revision, operationId: randomUUID() });
+
+test('sync drops stale sessions when another device changes the daily target in either merge direction', () => {
+  const now = Date.now(), base = emptyState(now);
+  const words = Array.from({ length: 30 }, (_, i) => ({ id: `target-${i}`, jlpt: 'n5' }));
+  for (const target of [0, 5]) {
+    const studying = structuredClone(base), settings = structuredClone(base);
+    const session = startSession(studying, words, now);
+    for (let i = 0; i < 2; i++) gradeWord(studying, session.ids[session.cursor++], 'remember', now);
+    setDailyNew(settings, target);
+    for (const [local, remote] of [[studying, settings], [settings, studying]]) {
+      const merged = mergeStates(base, local, remote);
+      assert.equal(merged.settings.dailyNew, target);
+      assert.equal(merged.session, null);
+      assert.equal(statsFor(merged, words, now).newToday, 2);
+      const fresh = startSession(merged, words, now);
+      assert.equal(fresh?.ids.length ?? 0, Math.max(0, target - 2));
+    }
+  }
+});
 
 test('explicit guest import adds records across different restore histories without replacing the account', () => {
   for (const restoredAccount of [false, true]) {

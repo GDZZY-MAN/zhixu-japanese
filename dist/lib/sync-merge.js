@@ -66,6 +66,8 @@ export function mergeStates(base = emptyState(), local, remote) {
     };
   }
   result.session = choose(base.session, local.session, remote.session);
+  // Task and target must not come from incompatible device snapshots.
+  if (local.settings.dailyNew !== remote.settings.dailyNew) result.session = null;
   result.meta = { createdAt: Math.min(local.meta.createdAt, remote.meta.createdAt), lastBackupAt: Math.max(local.meta.lastBackupAt ?? 0, remote.meta.lastBackupAt ?? 0) || null };
   if (local.meta.restore) result.meta.restore = copy(local.meta.restore);
   return result;
